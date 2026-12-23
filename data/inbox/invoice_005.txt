@@ -1,0 +1,6 @@
+From: SafeHands Supplies (GSTIN 27HWDCA0772V1ZL)
+invoice_number=SAF/26-424; date=2026-12-14; po=PO-4505
+place_of_supply_state=33
+line: code=BLT-M8; qty=23; price=265.0; gst=18.0
+taxable=6095.0; cgst=0.0; sgst=0.0; igst=1097.1; total=7192.1
+pay_to=837832661663

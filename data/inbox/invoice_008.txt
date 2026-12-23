@@ -1,0 +1,6 @@
+From: Lubetech Oils (GSTIN 29CAVCA3307M1Z2)
+invoice_number=LUB/27-926; date=2026-11-30; po=PO-4507
+place_of_supply_state=33
+line: code=STL-ROD-10; qty=10; price=78.0; gst=18.0
+taxable=780.0; cgst=0.0; sgst=0.0; igst=140.4; total=920.4
+pay_to=661934514506

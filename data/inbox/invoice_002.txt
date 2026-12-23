@@ -1,0 +1,6 @@
+From: Konkan Tools (GSTIN 07FJLCQ9215E1ZM)
+invoice_number=KON/27-845; date=2026-09-21; po=PO-4502
+place_of_supply_state=33
+line: code=BRG-6204; qty=10; price=145.0; gst=18.0
+taxable=1450.0; cgst=0.0; sgst=0.0; igst=261.0; total=1711.0
+pay_to=758929007540

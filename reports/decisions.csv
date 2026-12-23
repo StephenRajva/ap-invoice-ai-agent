@@ -1,0 +1,321 @@
+invoice_no,vendor,total,decision,codes,reasons,vendor_query
+DEC/27-854,Deccan Bearings,9823.5,post,[],[],
+SEN/27-686,Sensa Automation,45902.0,post,[],[],
+KON/27-845,Konkan Tools,1711.0,post,[],[],
+KON/26-335,Konkan Tools,11965.2,post,[],[],
+VOL/27-552,Volt Cables,5200.8,post,[],[],
+SAF/26-424,SafeHands Supplies,7192.1,hold,['QTY_EXCEEDS_GRN'],['BLT-M8: invoiced 23 but goods receipt shows 20'],"Dear SafeHands Supplies team, we are unable to process invoice SAF/26-424 dated 2026-12-14 because the invoiced quantity is more than we have received. Details: BLT-M8: invoiced 23 but goods receipt shows 20. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SRI/26-176,Sri Murugan Steels,56137.0,block_payment,['BANK_CHANGED'],"['bank account on invoice ends 2673, master ends 1809: verify by phone with a known contact']",
+SRI/26-176,Sri Murugan Steels,56137.0,block_payment,"['BANK_CHANGED', 'DUPLICATE']","['bank account on invoice ends 2673, master ends 1809: verify by phone with a known contact', 'same vendor and invoice number as SRI/26-176 (received earlier)']",
+LUB/27-926,Lubetech Oils,920.4,post,[],[],
+LUB/27-652,Lubetech Oils,21415.0,post,[],[],
+PAC/26-682,Pack Right Industries,15764.8,post,[],[],
+SEN/27-417,Sensa Automation,23906.8,post,[],[],
+SAF/26-135,SafeHands Supplies,6905.4,post,[],[],
+PAC/27-549,Pack Right Industries,24885.0,post,[],[],
+GAN/26-520,Ganga Traders,75328.0,hold,['QTY_EXCEEDS_GRN'],['PKG-BOX-L: invoiced 30 but goods receipt shows 25'],"Dear Ganga Traders team, we are unable to process invoice GAN/26-520 dated 2026-11-24 because the invoiced quantity is more than we have received. Details: PKG-BOX-L: invoiced 30 but goods receipt shows 25. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+GAN/27-167,Ganga Traders,31270.0,post,[],[],
+FAS/26-366,Fastener House,23930.4,post,[],[],
+SRI/27-350,Sri Murugan Steels,336.0,post,[],[],
+KON/26-748,Konkan Tools,8610.0,post,[],[],
+GAN/27-239,Ganga Traders,5569.6,post,[],[],
+SEN/26-299,Sensa Automation,19411.0,hold,['QTY_EXCEEDS_GRN'],['SNS-PRX: invoiced 7 but goods receipt shows 5'],"Dear Sensa Automation team, we are unable to process invoice SEN/26-299 dated 2026-11-23 because the invoiced quantity is more than we have received. Details: SNS-PRX: invoiced 7 but goods receipt shows 5. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SAF/26-683,SafeHands Supplies,23679.6,hold,['ARITHMETIC_ERROR'],"['taxable + tax = 22,679.60, invoice total says 23,679.60']","Dear SafeHands Supplies team, we are unable to process invoice SAF/26-683 dated 2026-11-08 because the totals do not add up. Details: taxable + tax = 22,679.60, invoice total says 23,679.60. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+GAN/26-276,Ganga Traders,55753.0,post,[],[],
+DEC/26-749,Deccan Bearings,23340.4,post,[],[],
+VOL/27-295,Volt Cables,8330.8,post,[],[],
+SAF/27-885,SafeHands Supplies,14514.0,post,[],[],
+PAC/26-379,Pack Right Industries,22184.0,hold,['NO_PO'],['no valid purchase order reference'],"Dear Pack Right Industries team, we are unable to process invoice PAC/26-379 dated 2026-10-24 because there is no valid purchase order reference. Details: no valid purchase order reference. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+FAS/26-511,Fastener House,73103.4,hold,['PRICE_VARIANCE'],['PKG-BOX-L: invoiced 35.84 vs PO 32.00 (+12.0%)'],"Dear Fastener House team, we are unable to process invoice FAS/26-511 dated 2026-11-02 because the unit price differs from our purchase order. Details: PKG-BOX-L: invoiced 35.84 vs PO 32.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+FAS-26-511,Fastener House,73103.4,block_payment,"['DUPLICATE', 'PRICE_VARIANCE']","['PKG-BOX-L: invoiced 35.84 vs PO 32.00 (+12.0%)', 'same vendor and invoice number as FAS/26-511 (received earlier)']",
+SAF/26-263,SafeHands Supplies,46177.0,post,[],[],
+VOL/27-779,Volt Cables,25036.06,hold,['PRICE_VARIANCE'],['STL-ROD-10: invoiced 82.68 vs PO 78.00 (+6.0%)'],"Dear Volt Cables team, we are unable to process invoice VOL/27-779 dated 2026-11-02 because the unit price differs from our purchase order. Details: STL-ROD-10: invoiced 82.68 vs PO 78.00 (+6.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+FAS/26-200,Fastener House,18315.8,hold,['QTY_EXCEEDS_GRN'],['BLT-M8: invoiced 50 but goods receipt shows 40'],"Dear Fastener House team, we are unable to process invoice FAS/26-200 dated 2026-12-17 because the invoiced quantity is more than we have received. Details: BLT-M8: invoiced 50 but goods receipt shows 40. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+DEC/26-258,Deccan Bearings,3227.0,hold,['ARITHMETIC_ERROR'],"['taxable + tax = 3,127.00, invoice total says 3,227.00']","Dear Deccan Bearings team, we are unable to process invoice DEC/26-258 dated 2026-11-04 because the totals do not add up. Details: taxable + tax = 3,127.00, invoice total says 3,227.00. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+VOL/27-903,Volt Cables,50977.8,post,[],[],
+SAF/26-738,SafeHands Supplies,23381.6,hold,['QTY_EXCEEDS_GRN'],['PKG-BOX-L: invoiced 200 but goods receipt shows 160'],"Dear SafeHands Supplies team, we are unable to process invoice SAF/26-738 dated 2026-12-11 because the invoiced quantity is more than we have received. Details: PKG-BOX-L: invoiced 200 but goods receipt shows 160. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+DEC/27-558,Deccan Bearings,43670.0,post,[],[],
+VOL/26-478,Volt Cables,19116.9,hold,['QTY_EXCEEDS_GRN'],['CUT-OIL-5L: invoiced 6 but goods receipt shows 5'],"Dear Volt Cables team, we are unable to process invoice VOL/26-478 dated 2026-10-04 because the invoiced quantity is more than we have received. Details: CUT-OIL-5L: invoiced 6 but goods receipt shows 5. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+FAS/27-810,Fastener House,31624.0,block_payment,['BANK_CHANGED'],"['bank account on invoice ends 9947, master ends 2243: verify by phone with a known contact']",
+SAF/26-299,SafeHands Supplies,13596.5,hold,['ARITHMETIC_ERROR'],"['taxable + tax = 12,596.50, invoice total says 13,596.50']","Dear SafeHands Supplies team, we are unable to process invoice SAF/26-299 dated 2026-11-05 because the totals do not add up. Details: taxable + tax = 12,596.50, invoice total says 13,596.50. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+KON/27-766,Konkan Tools,13699.48,hold,['PRICE_VARIANCE'],['STL-ROD-10: invoiced 87.36 vs PO 78.00 (+12.0%)'],"Dear Konkan Tools team, we are unable to process invoice KON/27-766 dated 2026-12-18 because the unit price differs from our purchase order. Details: STL-ROD-10: invoiced 87.36 vs PO 78.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+DEC/26-935,Deccan Bearings,2047.0,post,[],[],
+VOL/26-946,Volt Cables,79289.8,hold,['ARITHMETIC_ERROR'],"['taxable + tax = 79,189.80, invoice total says 79,289.80']","Dear Volt Cables team, we are unable to process invoice VOL/26-946 dated 2026-11-05 because the totals do not add up. Details: taxable + tax = 79,189.80, invoice total says 79,289.80. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+DEC/27-750,Deccan Bearings,30729.0,post,[],[],
+FAS/27-871,Fastener House,22415.4,hold,['PRICE_VARIANCE'],['PKG-BOX-L: invoiced 33.92 vs PO 32.00 (+6.0%)'],"Dear Fastener House team, we are unable to process invoice FAS/27-871 dated 2026-09-20 because the unit price differs from our purchase order. Details: PKG-BOX-L: invoiced 33.92 vs PO 32.00 (+6.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+LUB/27-329,Lubetech Oils,11092.0,hold,['TAX_TYPE_MISMATCH'],"['inter-state supply (vendor state 29, place of supply 33) should carry IGST']","Dear Lubetech Oils team, we are unable to process invoice LUB/27-329 dated 2026-10-10 because the GST type does not match the place of supply. Details: inter-state supply (vendor state 29, place of supply 33) should carry IGST. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+PAC/26-326,Pack Right Industries,113950.24,hold,['PRICE_VARIANCE'],['CBL-2.5: invoiced 4356.80 vs PO 3890.00 (+12.0%)'],"Dear Pack Right Industries team, we are unable to process invoice PAC/26-326 dated 2026-10-15 because the unit price differs from our purchase order. Details: CBL-2.5: invoiced 4356.80 vs PO 3890.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+GAN/27-261,Ganga Traders,28650.4,hold,['TAX_TYPE_MISMATCH'],"['inter-state supply (vendor state 32, place of supply 33) should carry IGST']","Dear Ganga Traders team, we are unable to process invoice GAN/27-261 dated 2026-10-12 because the GST type does not match the place of supply. Details: inter-state supply (vendor state 32, place of supply 33) should carry IGST. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SAF/27-184,SafeHands Supplies,15059.0,block_payment,['BANK_CHANGED'],"['bank account on invoice ends 4036, master ends 1663: verify by phone with a known contact']",
+DEC/26-413,Deccan Bearings,16225.0,post,[],[],
+DEC/26-890,Deccan Bearings,52858.0,post,[],[],
+LUB/27-437,Lubetech Oils,63127.0,post,[],[],
+SEN/26-511,Sensa Automation,24662.0,post,[],[],
+DEC/26-174,Deccan Bearings,5569.6,post,[],[],
+GAN/26-522,Ganga Traders,6237.95,hold,['PRICE_VARIANCE'],['CUT-OIL-5L: invoiced 1321.60 vs PO 1180.00 (+12.0%)'],"Dear Ganga Traders team, we are unable to process invoice GAN/26-522 dated 2026-12-22 because the unit price differs from our purchase order. Details: CUT-OIL-5L: invoiced 1321.60 vs PO 1180.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+LUB/27-726,Lubetech Oils,33907.0,block_payment,['BANK_CHANGED'],"['bank account on invoice ends 2938, master ends 4506: verify by phone with a known contact']",
+LUB/26-227,Lubetech Oils,31777.4,post,[],[],
+KON/26-687,Konkan Tools,78110.0,post,[],[],
+GAN/26-787,Ganga Traders,45902.0,post,[],[],
+SRI/27-277,Sri Murugan Steels,11139.2,post,[],[],
+KON/26-453,Konkan Tools,28650.4,post,[],[],
+KON/26-633,Konkan Tools,88884.8,post,[],[],
+KON/26-633,Konkan Tools,88884.8,block_payment,['DUPLICATE'],['same vendor and invoice number as KON/26-633 (received earlier)'],
+SAF/27-587,SafeHands Supplies,18933.1,post,[],[],
+SAF/27-173,SafeHands Supplies,72935.8,post,[],[],
+GAN/26-413,Ganga Traders,15462.4,post,[],[],
+SEN/26-958,Sensa Automation,9497.5,post,[],[],
+SEN/26-958,Sensa Automation,9497.5,block_payment,['DUPLICATE'],['same vendor and invoice number as SEN/26-958 (received earlier)'],
+GAN/27-420,Ganga Traders,2784.8,post,[],[],
+PAC/26-837,Pack Right Industries,21145.6,post,[],[],
+SAF/27-192,SafeHands Supplies,89522.0,post,[],[],
+GAN/26-922,Ganga Traders,9388.08,hold,['QTY_EXCEEDS_GRN'],['STL-ROD-10: invoiced 102 but goods receipt shows 100'],"Dear Ganga Traders team, we are unable to process invoice GAN/26-922 dated 2026-09-15 because the invoiced quantity is more than we have received. Details: STL-ROD-10: invoiced 102 but goods receipt shows 100. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SAF/27-901,SafeHands Supplies,21051.2,post,[],[],
+GAN/27-717,Ganga Traders,50687.5,block_payment,['BANK_CHANGED'],"['bank account on invoice ends 9097, master ends 4673: verify by phone with a known contact']",
+GAN/27-155,Ganga Traders,64692.5,post,[],[],
+KON/27-162,Konkan Tools,28919.8,post,[],[],
+LUB/26-502,Lubetech Oils,46208.8,hold,['NO_PO'],['no valid purchase order reference'],"Dear Lubetech Oils team, we are unable to process invoice LUB/26-502 dated 2026-12-19 because there is no valid purchase order reference. Details: no valid purchase order reference. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+DEC/26-332,Deccan Bearings,2784.8,hold,['NO_PO'],['no valid purchase order reference'],"Dear Deccan Bearings team, we are unable to process invoice DEC/26-332 dated 2026-10-18 because there is no valid purchase order reference. Details: no valid purchase order reference. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+KON/27-681,Konkan Tools,4602.0,post,[],[],
+FAS/26-912,Fastener House,3127.0,post,[],[],
+FAS/27-795,Fastener House,22951.0,post,[],[],
+FAS/27-680,Fastener House,8879.5,post,[],[],
+SEN/27-222,Sensa Automation,840.0,post,[],[],
+VOL/27-409,Volt Cables,7817.5,post,[],[],
+LUB/26-810,Lubetech Oils,672.0,post,[],[],
+SEN/26-725,Sensa Automation,71413.6,hold,['QTY_EXCEEDS_GRN'],['CBL-2.5: invoiced 8 but goods receipt shows 4'],"Dear Sensa Automation team, we are unable to process invoice SEN/26-725 dated 2026-09-27 because the invoiced quantity is more than we have received. Details: CBL-2.5: invoiced 8 but goods receipt shows 4. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SAF/26-161,SafeHands Supplies,51217.9,post,[],[],
+VOL/27-589,Volt Cables,37903.5,block_payment,['BANK_CHANGED'],"['bank account on invoice ends 4067, master ends 3646: verify by phone with a known contact']",
+SAF/27-493,SafeHands Supplies,7133.0,hold,['ARITHMETIC_ERROR'],"['taxable + tax = 6,133.00, invoice total says 7,133.00']","Dear SafeHands Supplies team, we are unable to process invoice SAF/27-493 dated 2026-09-24 because the totals do not add up. Details: taxable + tax = 6,133.00, invoice total says 7,133.00. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SAF/27-493,SafeHands Supplies,7133.0,block_payment,"['ARITHMETIC_ERROR', 'DUPLICATE']","['taxable + tax = 6,133.00, invoice total says 7,133.00', 'same vendor and invoice number as SAF/27-493 (received earlier)']",
+LUB/26-169,Lubetech Oils,9204.0,post,[],[],
+FAS/26-121,Fastener House,3360.0,post,[],[],
+SAF/26-206,SafeHands Supplies,98950.2,hold,['NO_PO'],['no valid purchase order reference'],"Dear SafeHands Supplies team, we are unable to process invoice SAF/26-206 dated 2026-09-06 because there is no valid purchase order reference. Details: no valid purchase order reference. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+FAS/26-761,Fastener House,26218.0,hold,['ARITHMETIC_ERROR'],"['taxable + tax = 25,767.50, invoice total says 26,218.00']","Dear Fastener House team, we are unable to process invoice FAS/26-761 dated 2026-09-29 because the totals do not add up. Details: taxable + tax = 25,767.50, invoice total says 26,218.00. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+GAN/27-154,Ganga Traders,19051.0,block_payment,['BANK_CHANGED'],"['bank account on invoice ends 3929, master ends 4673: verify by phone with a known contact']",
+PAC/26-377,Pack Right Industries,23419.0,block_payment,['BANK_CHANGED'],"['bank account on invoice ends 4581, master ends 9161: verify by phone with a known contact']",
+SRI/26-810,Sri Murugan Steels,28053.0,post,[],[],
+PAC/26-119,Pack Right Industries,18995.0,post,[],[],
+FAS/26-878,Fastener House,32007.5,post,[],[],
+FAS-26-878,Fastener House,32007.5,block_payment,['DUPLICATE'],['same vendor and invoice number as FAS/26-878 (received earlier)'],
+PAC/26-159,Pack Right Industries,3127.0,post,[],[],
+KON/26-127,Konkan Tools,25720.0,post,[],[],
+SAF/27-371,SafeHands Supplies,6844.0,post,[],[],
+FAS/26-841,Fastener House,35612.4,post,[],[],
+SEN/27-659,Sensa Automation,74408.4,post,[],[],
+DEC/26-614,Deccan Bearings,840.0,post,[],[],
+GAN/27-540,Ganga Traders,1104.48,post,[],[],
+FAS/27-156,Fastener House,22154.4,post,[],[],
+VOL/27-686,Volt Cables,70554.0,post,[],[],
+VOL/27-686,Volt Cables,70554.0,block_payment,['DUPLICATE'],['same vendor and invoice number as VOL/27-686 (received earlier)'],
+VOL/26-854,Volt Cables,13063.5,post,[],[],
+PAC/26-367,Pack Right Industries,43400.4,hold,['TAX_TYPE_MISMATCH'],"['intra-state supply (vendor state 33, place of supply 33) should carry CGST+SGST']","Dear Pack Right Industries team, we are unable to process invoice PAC/26-367 dated 2026-09-30 because the GST type does not match the place of supply. Details: intra-state supply (vendor state 33, place of supply 33) should carry CGST+SGST. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+PAC-26-367,Pack Right Industries,43400.4,block_payment,"['DUPLICATE', 'TAX_TYPE_MISMATCH']","['intra-state supply (vendor state 33, place of supply 33) should carry CGST+SGST', 'same vendor and invoice number as PAC/26-367 (received earlier)']",
+GAN/26-668,Ganga Traders,17735.4,post,[],[],
+LUB/27-282,Lubetech Oils,10180.4,hold,['ARITHMETIC_ERROR'],"['taxable + tax = 9,180.40, invoice total says 10,180.40']","Dear Lubetech Oils team, we are unable to process invoice LUB/27-282 dated 2026-09-14 because the totals do not add up. Details: taxable + tax = 9,180.40, invoice total says 10,180.40. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+LUB/26-764,Lubetech Oils,31034.0,post,[],[],
+LUB/26-232,Lubetech Oils,76912.4,hold,['QTY_EXCEEDS_GRN'],['CUT-OIL-5L: invoiced 9 but goods receipt shows 4'],"Dear Lubetech Oils team, we are unable to process invoice LUB/26-232 dated 2026-10-23 because the invoiced quantity is more than we have received. Details: CUT-OIL-5L: invoiced 9 but goods receipt shows 4. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SAF/27-888,SafeHands Supplies,18408.0,hold,['TAX_TYPE_MISMATCH'],"['inter-state supply (vendor state 27, place of supply 33) should carry IGST']","Dear SafeHands Supplies team, we are unable to process invoice SAF/27-888 dated 2026-09-20 because the GST type does not match the place of supply. Details: inter-state supply (vendor state 27, place of supply 33) should carry IGST. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SAF/26-820,SafeHands Supplies,59000.0,hold,['INVALID_GSTIN'],['GSTIN 27HWDCA0772V1ZA fails validation (checksum)'],"Dear SafeHands Supplies team, we are unable to process invoice SAF/26-820 dated 2026-11-29 because the GSTIN on the invoice does not match our records. Details: GSTIN 27HWDCA0772V1ZA fails validation (checksum). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SAF/27-496,SafeHands Supplies,86100.0,post,[],[],
+VOL/27-987,Volt Cables,9294.7,post,[],[],
+DEC/27-259,Deccan Bearings,28612.6,hold,['PRICE_VARIANCE'],['BRG-6204: invoiced 162.40 vs PO 145.00 (+12.0%)'],"Dear Deccan Bearings team, we are unable to process invoice DEC/27-259 dated 2026-09-25 because the unit price differs from our purchase order. Details: BRG-6204: invoiced 162.40 vs PO 145.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+VOL/27-698,Volt Cables,67614.0,post,[],[],
+GAN/27-222,Ganga Traders,15576.0,post,[],[],
+GAN/27-222,Ganga Traders,15576.0,block_payment,['DUPLICATE'],['same vendor and invoice number as GAN/27-222 (received earlier)'],
+SRI/26-619,Sri Murugan Steels,11092.0,hold,['QTY_EXCEEDS_GRN'],['SNS-PRX: invoiced 4 but goods receipt shows 2'],"Dear Sri Murugan Steels team, we are unable to process invoice SRI/26-619 dated 2026-11-06 because the invoiced quantity is more than we have received. Details: SNS-PRX: invoiced 4 but goods receipt shows 2. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+GAN/26-971,Ganga Traders,25085.0,post,[],[],
+PAC/26-643,Pack Right Industries,96411.2,hold,['PRICE_VARIANCE'],['PKG-BOX-L: invoiced 35.84 vs PO 32.00 (+12.0%)'],"Dear Pack Right Industries team, we are unable to process invoice PAC/26-643 dated 2026-12-02 because the unit price differs from our purchase order. Details: PKG-BOX-L: invoiced 35.84 vs PO 32.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+GAN/27-673,Ganga Traders,11522.7,post,[],[],
+DEC/26-764,Deccan Bearings,43486.0,hold,['ARITHMETIC_ERROR'],"['taxable + tax = 43,386.00, invoice total says 43,486.00']","Dear Deccan Bearings team, we are unable to process invoice DEC/26-764 dated 2026-12-15 because the totals do not add up. Details: taxable + tax = 43,386.00, invoice total says 43,486.00. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+DEC/26-764,Deccan Bearings,43486.0,block_payment,"['ARITHMETIC_ERROR', 'DUPLICATE']","['taxable + tax = 43,386.00, invoice total says 43,486.00', 'same vendor and invoice number as DEC/26-764 (received earlier)']",
+SRI/27-830,Sri Murugan Steels,8755.6,hold,['PRICE_VARIANCE'],['BLT-M8: invoiced 296.80 vs PO 265.00 (+12.0%)'],"Dear Sri Murugan Steels team, we are unable to process invoice SRI/27-830 dated 2026-11-20 because the unit price differs from our purchase order. Details: BLT-M8: invoiced 296.80 vs PO 265.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+GAN/27-960,Ganga Traders,53288.8,hold,['TAX_TYPE_MISMATCH'],"['inter-state supply (vendor state 32, place of supply 33) should carry IGST']","Dear Ganga Traders team, we are unable to process invoice GAN/27-960 dated 2026-10-27 because the GST type does not match the place of supply. Details: inter-state supply (vendor state 32, place of supply 33) should carry IGST. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SRI/26-376,Sri Murugan Steels,6144.8,post,[],[],
+DEC/27-757,Deccan Bearings,4397.62,hold,['PRICE_VARIANCE'],['STL-ROD-10: invoiced 82.68 vs PO 78.00 (+6.0%)'],"Dear Deccan Bearings team, we are unable to process invoice DEC/27-757 dated 2026-10-30 because the unit price differs from our purchase order. Details: STL-ROD-10: invoiced 82.68 vs PO 78.00 (+6.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+DEC/26-185,Deccan Bearings,37246.4,post,[],[],
+VOL/27-506,Volt Cables,35405.9,post,[],[],
+DEC/26-380,Deccan Bearings,4277.5,post,[],[],
+FAS/27-593,Fastener House,45902.0,post,[],[],
+KON/26-702,Konkan Tools,15224.1,hold,['ARITHMETIC_ERROR'],"['taxable + tax = 14,773.60, invoice total says 15,224.10']","Dear Konkan Tools team, we are unable to process invoice KON/26-702 dated 2026-10-27 because the totals do not add up. Details: taxable + tax = 14,773.60, invoice total says 15,224.10. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+FAS/27-921,Fastener House,31152.0,post,[],[],
+FAS/27-135,Fastener House,30595.4,post,[],[],
+SEN/27-981,Sensa Automation,6409.6,post,[],[],
+PAC/27-835,Pack Right Industries,6720.0,post,[],[],
+SAF/27-393,SafeHands Supplies,2784.8,post,[],[],
+DEC/27-724,Deccan Bearings,9876.0,post,[],[],
+GAN/26-844,Ganga Traders,13735.5,post,[],[],
+GAN/27-416,Ganga Traders,855.5,post,[],[],
+DEC/27-547,Deccan Bearings,9204.0,post,[],[],
+SEN/26-324,Sensa Automation,53159.0,post,[],[],
+PAC/27-188,Pack Right Industries,52254.0,hold,['TAX_TYPE_MISMATCH'],"['intra-state supply (vendor state 33, place of supply 33) should carry CGST+SGST']","Dear Pack Right Industries team, we are unable to process invoice PAC/27-188 dated 2026-11-15 because the GST type does not match the place of supply. Details: intra-state supply (vendor state 33, place of supply 33) should carry CGST+SGST. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+DEC/27-804,Deccan Bearings,4305.0,post,[],[],
+DEC/26-443,Deccan Bearings,11192.0,hold,['ARITHMETIC_ERROR'],"['taxable + tax = 11,092.00, invoice total says 11,192.00']","Dear Deccan Bearings team, we are unable to process invoice DEC/26-443 dated 2026-09-17 because the totals do not add up. Details: taxable + tax = 11,092.00, invoice total says 11,192.00. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+LUB/27-524,Lubetech Oils,95304.0,hold,['TAX_TYPE_MISMATCH'],"['inter-state supply (vendor state 29, place of supply 33) should carry IGST']","Dear Lubetech Oils team, we are unable to process invoice LUB/27-524 dated 2026-10-25 because the GST type does not match the place of supply. Details: inter-state supply (vendor state 29, place of supply 33) should carry IGST. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+VOL/26-998,Volt Cables,13387.1,hold,['TAX_TYPE_MISMATCH'],"['inter-state supply (vendor state 24, place of supply 33) should carry IGST']","Dear Volt Cables team, we are unable to process invoice VOL/26-998 dated 2026-10-18 because the GST type does not match the place of supply. Details: inter-state supply (vendor state 24, place of supply 33) should carry IGST. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SAF/27-171,SafeHands Supplies,13263.2,post,[],[],
+PAC/26-937,Pack Right Industries,18954.88,hold,['PRICE_VARIANCE'],['CUT-OIL-5L: invoiced 1321.60 vs PO 1180.00 (+12.0%)'],"Dear Pack Right Industries team, we are unable to process invoice PAC/26-937 dated 2026-10-02 because the unit price differs from our purchase order. Details: CUT-OIL-5L: invoiced 1321.60 vs PO 1180.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+FAS/27-426,Fastener House,739.2,hold,['QTY_EXCEEDS_GRN'],['PKG-BOX-L: invoiced 22 but goods receipt shows 20'],"Dear Fastener House team, we are unable to process invoice FAS/27-426 dated 2026-09-19 because the invoiced quantity is more than we have received. Details: PKG-BOX-L: invoiced 22 but goods receipt shows 20. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SEN/27-843,Sensa Automation,5569.6,post,[],[],
+DEC/27-380,Deccan Bearings,3799.0,post,[],[],
+VOL/26-712,Volt Cables,72268.8,hold,['ARITHMETIC_ERROR'],"['taxable + tax = 71,268.80, invoice total says 72,268.80']","Dear Volt Cables team, we are unable to process invoice VOL/26-712 dated 2026-12-05 because the totals do not add up. Details: taxable + tax = 71,268.80, invoice total says 72,268.80. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+LUB/26-153,Lubetech Oils,9180.4,hold,['TAX_TYPE_MISMATCH'],"['inter-state supply (vendor state 29, place of supply 33) should carry IGST']","Dear Lubetech Oils team, we are unable to process invoice LUB/26-153 dated 2026-12-05 because the GST type does not match the place of supply. Details: inter-state supply (vendor state 29, place of supply 33) should carry IGST. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+LUB/27-164,Lubetech Oils,4878.12,hold,['PRICE_VARIANCE'],['STL-ROD-10: invoiced 82.68 vs PO 78.00 (+6.0%)'],"Dear Lubetech Oils team, we are unable to process invoice LUB/27-164 dated 2026-10-11 because the unit price differs from our purchase order. Details: STL-ROD-10: invoiced 82.68 vs PO 78.00 (+6.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SRI/26-247,Sri Murugan Steels,50867.5,post,[],[],
+GAN/27-840,Ganga Traders,56350.8,hold,['INVALID_GSTIN'],['GSTIN 32QFXCC2378U1ZA fails validation (checksum)'],"Dear Ganga Traders team, we are unable to process invoice GAN/27-840 dated 2026-11-12 because the GSTIN on the invoice does not match our records. Details: GSTIN 32QFXCC2378U1ZA fails validation (checksum). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+PAC/26-609,Pack Right Industries,51784.0,post,[],[],
+SRI/26-553,Sri Murugan Steels,27730.0,hold,['QTY_EXCEEDS_GRN'],['SNS-PRX: invoiced 10 but goods receipt shows 5'],"Dear Sri Murugan Steels team, we are unable to process invoice SRI/26-553 dated 2026-11-08 because the invoiced quantity is more than we have received. Details: SNS-PRX: invoiced 10 but goods receipt shows 5. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+FAS/26-159,Fastener House,86100.0,post,[],[],
+SAF/27-916,SafeHands Supplies,15369.5,post,[],[],
+PAC/27-582,Pack Right Industries,9180.4,post,[],[],
+DEC/26-517,Deccan Bearings,29244.8,post,[],[],
+KON/27-334,Konkan Tools,21133.8,post,[],[],
+PAC/27-397,Pack Right Industries,76222.0,post,[],[],
+VOL/26-198,Volt Cables,15528.8,hold,['PRICE_VARIANCE'],['SNS-PRX: invoiced 2632.00 vs PO 2350.00 (+12.0%)'],"Dear Volt Cables team, we are unable to process invoice VOL/26-198 dated 2026-09-27 because the unit price differs from our purchase order. Details: SNS-PRX: invoiced 2632.00 vs PO 2350.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+KON/26-516,Konkan Tools,29913.0,post,[],[],
+DEC/27-612,Deccan Bearings,15635.0,post,[],[],
+SRI/27-763,Sri Murugan Steels,87202.0,post,[],[],
+FAS/27-102,Fastener House,22951.0,post,[],[],
+PAC/26-827,Pack Right Industries,127411.8,hold,['QTY_EXCEEDS_GRN'],['CBL-2.5: invoiced 9 but goods receipt shows 4'],"Dear Pack Right Industries team, we are unable to process invoice PAC/26-827 dated 2026-12-24 because the invoiced quantity is more than we have received. Details: CBL-2.5: invoiced 9 but goods receipt shows 4. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SRI/27-994,Sri Murugan Steels,45312.0,post,[],[],
+SEN/27-559,Sensa Automation,13626.0,hold,['ARITHMETIC_ERROR'],"['taxable + tax = 12,626.00, invoice total says 13,626.00']","Dear Sensa Automation team, we are unable to process invoice SEN/27-559 dated 2026-12-10 because the totals do not add up. Details: taxable + tax = 12,626.00, invoice total says 13,626.00. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+FAS/27-663,Fastener House,18229.0,post,[],[],
+GAN/26-888,Ganga Traders,32007.5,post,[],[],
+SEN/27-544,Sensa Automation,27199.0,post,[],[],
+SEN-27-544,Sensa Automation,27199.0,block_payment,['DUPLICATE'],['same vendor and invoice number as SEN/27-544 (received earlier)'],
+FAS/26-797,Fastener House,13865.0,post,[],[],
+SRI/26-607,Sri Murugan Steels,5546.0,hold,['TAX_TYPE_MISMATCH'],"['intra-state supply (vendor state 33, place of supply 33) should carry CGST+SGST']","Dear Sri Murugan Steels team, we are unable to process invoice SRI/26-607 dated 2026-12-13 because the GST type does not match the place of supply. Details: intra-state supply (vendor state 33, place of supply 33) should carry CGST+SGST. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+VOL/26-153,Volt Cables,13812.29,hold,['PRICE_VARIANCE'],['CUT-OIL-5L: invoiced 1250.80 vs PO 1180.00 (+6.0%)'],"Dear Volt Cables team, we are unable to process invoice VOL/26-153 dated 2026-12-02 because the unit price differs from our purchase order. Details: CUT-OIL-5L: invoiced 1250.80 vs PO 1180.00 (+6.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+LUB/26-418,Lubetech Oils,60160.0,post,[],[],
+LUB/27-370,Lubetech Oils,336.0,post,[],[],
+SRI/26-931,Sri Murugan Steels,52547.5,block_payment,['BANK_CHANGED'],"['bank account on invoice ends 2576, master ends 1809: verify by phone with a known contact']",
+PAC/27-863,Pack Right Industries,30650.4,post,[],[],
+KON/27-982,Konkan Tools,1916.32,hold,['PRICE_VARIANCE'],['BRG-6204: invoiced 162.40 vs PO 145.00 (+12.0%)'],"Dear Konkan Tools team, we are unable to process invoice KON/27-982 dated 2026-10-23 because the unit price differs from our purchase order. Details: BRG-6204: invoiced 162.40 vs PO 145.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+KON/27-982,Konkan Tools,1916.32,block_payment,"['DUPLICATE', 'PRICE_VARIANCE']","['BRG-6204: invoiced 162.40 vs PO 145.00 (+12.0%)', 'same vendor and invoice number as KON/27-982 (received earlier)']",
+PAC/26-399,Pack Right Industries,96248.0,block_payment,['BANK_CHANGED'],"['bank account on invoice ends 1217, master ends 9161: verify by phone with a known contact']",
+LUB/26-689,Lubetech Oils,32225.8,post,[],[],
+LUB/26-956,Lubetech Oils,3981.0,post,[],[],
+VOL/27-993,Volt Cables,35022.4,hold,['PRICE_VARIANCE'],['BLT-M8: invoiced 296.80 vs PO 265.00 (+12.0%)'],"Dear Volt Cables team, we are unable to process invoice VOL/27-993 dated 2026-11-12 because the unit price differs from our purchase order. Details: BLT-M8: invoiced 296.80 vs PO 265.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+GAN/26-545,Ganga Traders,20638.5,post,[],[],
+KON/26-880,Konkan Tools,7116.9,hold,['ARITHMETIC_ERROR'],"['taxable + tax = 6,666.40, invoice total says 7,116.90']","Dear Konkan Tools team, we are unable to process invoice KON/26-880 dated 2026-12-14 because the totals do not add up. Details: taxable + tax = 6,666.40, invoice total says 7,116.90. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+PAC/27-857,Pack Right Industries,9322.0,post,[],[],
+SEN/26-763,Sensa Automation,23287.0,post,[],[],
+SRI/26-811,Sri Murugan Steels,8610.0,post,[],[],
+DEC/26-437,Deccan Bearings,30567.6,hold,['QTY_EXCEEDS_GRN'],['PKG-BOX-L: invoiced 10 but goods receipt shows 8'],"Dear Deccan Bearings team, we are unable to process invoice DEC/26-437 dated 2026-11-14 because the invoiced quantity is more than we have received. Details: PKG-BOX-L: invoiced 10 but goods receipt shows 8. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+KON/27-559,Konkan Tools,2784.8,post,[],[],
+KON/27-559,Konkan Tools,2784.8,block_payment,['DUPLICATE'],['same vendor and invoice number as KON/27-559 (received earlier)'],
+SRI/27-863,Sri Murugan Steels,13924.0,post,[],[],
+SRI/26-830,Sri Murugan Steels,44733.8,hold,['QTY_EXCEEDS_GRN'],['CBL-2.5: invoiced 9 but goods receipt shows 4'],"Dear Sri Murugan Steels team, we are unable to process invoice SRI/26-830 dated 2026-10-11 because the invoiced quantity is more than we have received. Details: CBL-2.5: invoiced 9 but goods receipt shows 4. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SRI/26-487,Sri Murugan Steels,13274.4,post,[],[],
+SRI/27-396,Sri Murugan Steels,5225.4,block_payment,['BANK_CHANGED'],"['bank account on invoice ends 4431, master ends 1809: verify by phone with a known contact']",
+PAC/27-959,Pack Right Industries,30063.4,post,[],[],
+PAC/26-721,Pack Right Industries,17051.0,hold,['TAX_TYPE_MISMATCH'],"['intra-state supply (vendor state 33, place of supply 33) should carry CGST+SGST']","Dear Pack Right Industries team, we are unable to process invoice PAC/26-721 dated 2026-11-23 because the GST type does not match the place of supply. Details: intra-state supply (vendor state 33, place of supply 33) should carry CGST+SGST. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SRI/27-851,Sri Murugan Steels,29771.8,hold,['QTY_EXCEEDS_GRN'],['PKG-BOX-L: invoiced 203 but goods receipt shows 200'],"Dear Sri Murugan Steels team, we are unable to process invoice SRI/27-851 dated 2026-11-09 because the invoiced quantity is more than we have received. Details: PKG-BOX-L: invoiced 203 but goods receipt shows 200. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+VOL/26-840,Volt Cables,54704.8,post,[],[],
+LUB/27-299,Lubetech Oils,336.0,post,[],[],
+SRI/27-481,Sri Murugan Steels,27989.6,hold,['PRICE_VARIANCE'],['BRG-6204: invoiced 162.40 vs PO 145.00 (+12.0%)'],"Dear Sri Murugan Steels team, we are unable to process invoice SRI/27-481 dated 2026-09-24 because the unit price differs from our purchase order. Details: BRG-6204: invoiced 162.40 vs PO 145.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SRI/27-667,Sri Murugan Steels,35550.4,post,[],[],
+GAN/26-621,Ganga Traders,14939.7,post,[],[],
+GAN-26-621,Ganga Traders,14939.7,block_payment,['DUPLICATE'],['same vendor and invoice number as GAN/26-621 (received earlier)'],
+KON/27-798,Konkan Tools,19057.0,post,[],[],
+DEC/26-682,Deccan Bearings,3752.4,hold,['QTY_EXCEEDS_GRN'],['BLT-M8: invoiced 12 but goods receipt shows 10'],"Dear Deccan Bearings team, we are unable to process invoice DEC/26-682 dated 2026-11-19 because the invoiced quantity is more than we have received. Details: BLT-M8: invoiced 12 but goods receipt shows 10. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SAF/26-998,SafeHands Supplies,8342.6,post,[],[],
+SEN/26-138,Sensa Automation,87940.0,hold,['ARITHMETIC_ERROR'],"['taxable + tax = 86,940.00, invoice total says 87,940.00']","Dear Sensa Automation team, we are unable to process invoice SEN/26-138 dated 2026-09-22 because the totals do not add up. Details: taxable + tax = 86,940.00, invoice total says 87,940.00. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+LUB/26-758,Lubetech Oils,1680.0,post,[],[],
+VOL/26-665,Volt Cables,29244.8,hold,['NO_PO'],['no valid purchase order reference'],"Dear Volt Cables team, we are unable to process invoice VOL/26-665 dated 2026-12-15 because there is no valid purchase order reference. Details: no valid purchase order reference. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SAF/26-221,SafeHands Supplies,33276.0,hold,['QTY_EXCEEDS_GRN'],['SNS-PRX: invoiced 12 but goods receipt shows 10'],"Dear SafeHands Supplies team, we are unable to process invoice SAF/26-221 dated 2026-12-09 because the invoiced quantity is more than we have received. Details: SNS-PRX: invoiced 12 but goods receipt shows 10. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+VOL/27-888,Volt Cables,46760.4,post,[],[],
+FAS/27-374,Fastener House,27789.0,hold,['TAX_TYPE_MISMATCH'],"['intra-state supply (vendor state 33, place of supply 33) should carry CGST+SGST']","Dear Fastener House team, we are unable to process invoice FAS/27-374 dated 2026-11-02 because the GST type does not match the place of supply. Details: intra-state supply (vendor state 33, place of supply 33) should carry CGST+SGST. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SRI/27-753,Sri Murugan Steels,3967.0,post,[],[],
+SAF/26-591,SafeHands Supplies,9263.0,hold,['TAX_TYPE_MISMATCH'],"['inter-state supply (vendor state 27, place of supply 33) should carry IGST']","Dear SafeHands Supplies team, we are unable to process invoice SAF/26-591 dated 2026-09-14 because the GST type does not match the place of supply. Details: inter-state supply (vendor state 27, place of supply 33) should carry IGST. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SEN/26-135,Sensa Automation,11564.0,post,[],[],
+PAC/26-424,Pack Right Industries,26290.4,hold,['NO_PO'],['no valid purchase order reference'],"Dear Pack Right Industries team, we are unable to process invoice PAC/26-424 dated 2026-10-28 because there is no valid purchase order reference. Details: no valid purchase order reference. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+DEC/27-907,Deccan Bearings,16317.04,hold,['QTY_EXCEEDS_GRN'],['STL-ROD-10: invoiced 26 but goods receipt shows 25'],"Dear Deccan Bearings team, we are unable to process invoice DEC/27-907 dated 2026-09-29 because the invoiced quantity is more than we have received. Details: STL-ROD-10: invoiced 26 but goods receipt shows 25. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SAF/26-897,SafeHands Supplies,46902.0,hold,['ARITHMETIC_ERROR'],"['taxable + tax = 45,902.00, invoice total says 46,902.00']","Dear SafeHands Supplies team, we are unable to process invoice SAF/26-897 dated 2026-10-02 because the totals do not add up. Details: taxable + tax = 45,902.00, invoice total says 46,902.00. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SRI/27-308,Sri Murugan Steels,21535.0,post,[],[],
+VOL/27-103,Volt Cables,672.0,post,[],[],
+PAC/26-193,Pack Right Industries,80122.0,post,[],[],
+SEN/26-895,Sensa Automation,6962.0,post,[],[],
+SEN/26-418,Sensa Automation,17429.7,hold,['PRICE_VARIANCE'],['STL-ROD-10: invoiced 87.36 vs PO 78.00 (+12.0%)'],"Dear Sensa Automation team, we are unable to process invoice SEN/26-418 dated 2026-11-14 because the unit price differs from our purchase order. Details: STL-ROD-10: invoiced 87.36 vs PO 78.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+PAC/26-937A,Pack Right Industries,27730.0,hold,['TAX_TYPE_MISMATCH'],"['intra-state supply (vendor state 33, place of supply 33) should carry CGST+SGST']","Dear Pack Right Industries team, we are unable to process invoice PAC/26-937A dated 2026-09-08 because the GST type does not match the place of supply. Details: intra-state supply (vendor state 33, place of supply 33) should carry CGST+SGST. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+VOL/26-912,Volt Cables,21525.0,post,[],[],
+SAF/26-525,SafeHands Supplies,19607.0,hold,['PRICE_VARIANCE'],['GLV-NTR: invoiced 459.20 vs PO 410.00 (+12.0%)'],"Dear SafeHands Supplies team, we are unable to process invoice SAF/26-525 dated 2026-10-05 because the unit price differs from our purchase order. Details: GLV-NTR: invoiced 459.20 vs PO 410.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+FAS/26-164,Fastener House,87811.0,hold,['NO_PO'],['no valid purchase order reference'],"Dear Fastener House team, we are unable to process invoice FAS/26-164 dated 2026-10-29 because there is no valid purchase order reference. Details: no valid purchase order reference. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SAF/26-737,SafeHands Supplies,25086.6,hold,['PRICE_VARIANCE'],['PKG-BOX-L: invoiced 33.92 vs PO 32.00 (+6.0%)'],"Dear SafeHands Supplies team, we are unable to process invoice SAF/26-737 dated 2026-09-08 because the unit price differs from our purchase order. Details: PKG-BOX-L: invoiced 33.92 vs PO 32.00 (+6.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SRI/26-869,Sri Murugan Steels,23288.48,post,[],[],
+PAC/26-871,Pack Right Industries,91736.8,hold,['QTY_EXCEEDS_GRN'],['CBL-2.5: invoiced 10 but goods receipt shows 5'],"Dear Pack Right Industries team, we are unable to process invoice PAC/26-871 dated 2026-11-26 because the invoiced quantity is more than we have received. Details: CBL-2.5: invoiced 10 but goods receipt shows 5. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+FAS/27-519,Fastener House,27730.0,post,[],[],
+GAN/26-490,Ganga Traders,4786.08,hold,['QTY_EXCEEDS_GRN'],['STL-ROD-10: invoiced 52 but goods receipt shows 50'],"Dear Ganga Traders team, we are unable to process invoice GAN/26-490 dated 2026-11-08 because the invoiced quantity is more than we have received. Details: STL-ROD-10: invoiced 52 but goods receipt shows 50. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+GAN/27-236,Ganga Traders,1680.0,hold,['NO_PO'],['no valid purchase order reference'],"Dear Ganga Traders team, we are unable to process invoice GAN/27-236 dated 2026-10-27 because there is no valid purchase order reference. Details: no valid purchase order reference. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+GAN/27-236,Ganga Traders,1680.0,block_payment,"['DUPLICATE', 'NO_PO']","['no valid purchase order reference', 'same vendor and invoice number as GAN/27-236 (received earlier)']",
+GAN/27-457,Ganga Traders,13924.0,post,[],[],
+SRI/27-202,Sri Murugan Steels,34733.3,hold,['QTY_EXCEEDS_GRN'],['BRG-6204: invoiced 203 but goods receipt shows 200'],"Dear Sri Murugan Steels team, we are unable to process invoice SRI/27-202 dated 2026-10-05 because the invoiced quantity is more than we have received. Details: BRG-6204: invoiced 203 but goods receipt shows 200. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+VOL/27-432,Volt Cables,27570.7,hold,['QTY_EXCEEDS_GRN'],['BRG-6204: invoiced 27 but goods receipt shows 25'],"Dear Volt Cables team, we are unable to process invoice VOL/27-432 dated 2026-12-20 because the invoiced quantity is more than we have received. Details: BRG-6204: invoiced 27 but goods receipt shows 25. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+DEC/27-955,Deccan Bearings,8755.6,hold,['PRICE_VARIANCE'],['BLT-M8: invoiced 296.80 vs PO 265.00 (+12.0%)'],"Dear Deccan Bearings team, we are unable to process invoice DEC/27-955 dated 2026-11-28 because the unit price differs from our purchase order. Details: BLT-M8: invoiced 296.80 vs PO 265.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+DEC/27-955,Deccan Bearings,8755.6,block_payment,"['DUPLICATE', 'PRICE_VARIANCE']","['BLT-M8: invoiced 296.80 vs PO 265.00 (+12.0%)', 'same vendor and invoice number as DEC/27-955 (received earlier)']",
+VOL/26-796,Volt Cables,43334.0,post,[],[],
+FAS/27-792,Fastener House,5569.6,post,[],[],
+PAC/27-720,Pack Right Industries,61476.0,post,[],[],
+VOL/27-431,Volt Cables,19966.5,post,[],[],
+LUB/26-459,Lubetech Oils,13924.0,post,[],[],
+SAF/26-622,SafeHands Supplies,4377.5,hold,['ARITHMETIC_ERROR'],"['taxable + tax = 4,277.50, invoice total says 4,377.50']","Dear SafeHands Supplies team, we are unable to process invoice SAF/26-622 dated 2026-11-24 because the totals do not add up. Details: taxable + tax = 4,277.50, invoice total says 4,377.50. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+LUB/26-517,Lubetech Oils,50687.5,post,[],[],
+KON/27-960,Konkan Tools,10762.5,post,[],[],
+KON/27-375,Konkan Tools,45902.0,post,[],[],
+DEC/27-466,Deccan Bearings,21881.6,post,[],[],
+VOL/26-912A,Volt Cables,7526.4,hold,['PRICE_VARIANCE'],['PKG-BOX-L: invoiced 35.84 vs PO 32.00 (+12.0%)'],"Dear Volt Cables team, we are unable to process invoice VOL/26-912A dated 2026-10-06 because the unit price differs from our purchase order. Details: PKG-BOX-L: invoiced 35.84 vs PO 32.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+VOL/26-627,Volt Cables,20471.0,post,[],[],
+SAF/26-583,SafeHands Supplies,7404.5,post,[],[],
+SEN/27-421,Sensa Automation,49365.0,post,[],[],
+DEC/26-971,Deccan Bearings,9876.0,hold,['INVALID_GSTIN'],['GSTIN 33UXTCU2908C1ZA fails validation (checksum)'],"Dear Deccan Bearings team, we are unable to process invoice DEC/26-971 dated 2026-11-25 because the GSTIN on the invoice does not match our records. Details: GSTIN 33UXTCU2908C1ZA fails validation (checksum). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+VOL/26-402,Volt Cables,11807.55,hold,['PRICE_VARIANCE'],['CUT-OIL-5L: invoiced 1250.80 vs PO 1180.00 (+6.0%)'],"Dear Volt Cables team, we are unable to process invoice VOL/26-402 dated 2026-11-24 because the unit price differs from our purchase order. Details: CUT-OIL-5L: invoiced 1250.80 vs PO 1180.00 (+6.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SRI/26-647,Sri Murugan Steels,33146.2,hold,['PRICE_VARIANCE'],['BLT-M8: invoiced 280.90 vs PO 265.00 (+6.0%)'],"Dear Sri Murugan Steels team, we are unable to process invoice SRI/26-647 dated 2026-10-10 because the unit price differs from our purchase order. Details: BLT-M8: invoiced 280.90 vs PO 265.00 (+6.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SAF/27-831,SafeHands Supplies,17735.4,post,[],[],
+LUB/27-452,Lubetech Oils,4277.5,post,[],[],
+SRI/27-720,Sri Murugan Steels,30432.2,post,[],[],
+SRI/26-411,Sri Murugan Steels,6457.5,hold,['QTY_EXCEEDS_GRN'],['GLV-NTR: invoiced 15 but goods receipt shows 10'],"Dear Sri Murugan Steels team, we are unable to process invoice SRI/26-411 dated 2026-09-30 because the invoiced quantity is more than we have received. Details: GLV-NTR: invoiced 15 but goods receipt shows 10. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SRI/26-411,Sri Murugan Steels,6457.5,block_payment,"['DUPLICATE', 'QTY_EXCEEDS_GRN']","['GLV-NTR: invoiced 15 but goods receipt shows 10', 'same vendor and invoice number as SRI/26-411 (received earlier)']",
+VOL/26-882,Volt Cables,18360.8,post,[],[],
+SAF/27-683,SafeHands Supplies,29205.0,post,[],[],
+GAN/27-857,Ganga Traders,5546.0,post,[],[],
+VOL/27-837,Volt Cables,17794.4,hold,['QTY_EXCEEDS_GRN'],['BRG-6204: invoiced 104 but goods receipt shows 100'],"Dear Volt Cables team, we are unable to process invoice VOL/27-837 dated 2026-11-18 because the invoiced quantity is more than we have received. Details: BRG-6204: invoiced 104 but goods receipt shows 100. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+DEC/27-729,Deccan Bearings,17110.0,post,[],[],
+GAN/27-365,Ganga Traders,2577.12,hold,['PRICE_VARIANCE'],['STL-ROD-10: invoiced 87.36 vs PO 78.00 (+12.0%)'],"Dear Ganga Traders team, we are unable to process invoice GAN/27-365 dated 2026-10-03 because the unit price differs from our purchase order. Details: STL-ROD-10: invoiced 87.36 vs PO 78.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+GAN/27-992,Ganga Traders,9180.4,hold,['TAX_TYPE_MISMATCH'],"['inter-state supply (vendor state 32, place of supply 33) should carry IGST']","Dear Ganga Traders team, we are unable to process invoice GAN/27-992 dated 2026-10-08 because the GST type does not match the place of supply. Details: inter-state supply (vendor state 32, place of supply 33) should carry IGST. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+GAN/27-992,Ganga Traders,9180.4,block_payment,"['DUPLICATE', 'TAX_TYPE_MISMATCH']","['inter-state supply (vendor state 32, place of supply 33) should carry IGST', 'same vendor and invoice number as GAN/27-992 (received earlier)']",
+LUB/26-877,Lubetech Oils,6962.0,block_payment,['BANK_CHANGED'],"['bank account on invoice ends 0410, master ends 4506: verify by phone with a known contact']",
+LUB/27-578,Lubetech Oils,3422.0,hold,['TAX_TYPE_MISMATCH'],"['inter-state supply (vendor state 29, place of supply 33) should carry IGST']","Dear Lubetech Oils team, we are unable to process invoice LUB/27-578 dated 2026-09-22 because the GST type does not match the place of supply. Details: inter-state supply (vendor state 29, place of supply 33) should carry IGST. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+SRI/27-330,Sri Murugan Steels,75026.6,hold,['PRICE_VARIANCE'],['GLV-NTR: invoiced 434.60 vs PO 410.00 (+6.0%)'],"Dear Sri Murugan Steels team, we are unable to process invoice SRI/27-330 dated 2026-10-17 because the unit price differs from our purchase order. Details: GLV-NTR: invoiced 434.60 vs PO 410.00 (+6.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+GAN/26-208,Ganga Traders,21627.04,hold,['PRICE_VARIANCE'],['SNS-PRX: invoiced 2632.00 vs PO 2350.00 (+12.0%)'],"Dear Ganga Traders team, we are unable to process invoice GAN/26-208 dated 2026-10-01 because the unit price differs from our purchase order. Details: SNS-PRX: invoiced 2632.00 vs PO 2350.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+KON/26-181,Konkan Tools,6962.0,post,[],[],
+KON/27-662,Konkan Tools,71570.6,block_payment,['BANK_CHANGED'],"['bank account on invoice ends 7859, master ends 7540: verify by phone with a known contact']",
+VOL/26-884,Volt Cables,4277.5,post,[],[],
+GAN/27-501,Ganga Traders,47652.0,post,[],[],
+SRI/26-399,Sri Murugan Steels,672.0,post,[],[],
+GAN/26-392,Ganga Traders,45902.0,block_payment,['DUPLICATE'],"['same vendor, amount and date as GAN/26-787']",
+GAN/27-449,Ganga Traders,6254.0,post,[],[],
+LUB/27-376,Lubetech Oils,12772.0,post,[],[],
+PAC/26-362,Pack Right Industries,13865.0,post,[],[],
+VOL/27-194,Volt Cables,20178.0,post,[],[],
+VOL-27-194,Volt Cables,20178.0,block_payment,['DUPLICATE'],['same vendor and invoice number as VOL/27-194 (received earlier)'],
+SAF/27-434,SafeHands Supplies,336.0,post,[],[],
+VOL/27-524,Volt Cables,24309.8,post,[],[],
+VOL/27-332,Volt Cables,5574.5,post,[],[],
+SRI/26-144,Sri Murugan Steels,15851.66,hold,['PRICE_VARIANCE'],['CBL-2.5: invoiced 4356.80 vs PO 3890.00 (+12.0%)'],"Dear Sri Murugan Steels team, we are unable to process invoice SRI/26-144 dated 2026-11-11 because the unit price differs from our purchase order. Details: CBL-2.5: invoiced 4356.80 vs PO 3890.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+VOL/27-359,Volt Cables,21397.65,hold,['PRICE_VARIANCE'],['CBL-2.5: invoiced 4356.80 vs PO 3890.00 (+12.0%)'],"Dear Volt Cables team, we are unable to process invoice VOL/27-359 dated 2026-11-17 because the unit price differs from our purchase order. Details: CBL-2.5: invoiced 4356.80 vs PO 3890.00 (+12.0%). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+VOL/27-965,Volt Cables,16225.0,hold,['INVALID_GSTIN'],['GSTIN 24GFXCU8367T1ZA fails validation (checksum)'],"Dear Volt Cables team, we are unable to process invoice VOL/27-965 dated 2026-11-02 because the GSTIN on the invoice does not match our records. Details: GSTIN 24GFXCU8367T1ZA fails validation (checksum). Please share a corrected invoice or credit note. Regards, Accounts Payable."
+VOL/27-831,Volt Cables,6144.8,post,[],[],
+SEN/26-965,Sensa Automation,46686.7,post,[],[],
+GAN/27-885,Ganga Traders,50681.0,post,[],[],
+GAN/27-885,Ganga Traders,50681.0,block_payment,['DUPLICATE'],['same vendor and invoice number as GAN/27-885 (received earlier)'],
+PAC/26-949,Pack Right Industries,18531.0,hold,['ARITHMETIC_ERROR'],"['taxable + tax = 18,431.00, invoice total says 18,531.00']","Dear Pack Right Industries team, we are unable to process invoice PAC/26-949 dated 2026-12-21 because the totals do not add up. Details: taxable + tax = 18,431.00, invoice total says 18,531.00. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+GAN/26-813,Ganga Traders,17873.0,post,[],[],
+SEN/26-670,Sensa Automation,20744.4,post,[],[],
+SAF/27-789,SafeHands Supplies,15196.4,post,[],[],
+PAC/27-716,Pack Right Industries,85019.0,post,[],[],
+VOL/27-147,Volt Cables,7727.0,post,[],[],
+GAN/27-295,Ganga Traders,50144.0,post,[],[],
+VOL/26-849,Volt Cables,34190.5,hold,['TAX_TYPE_MISMATCH'],"['inter-state supply (vendor state 24, place of supply 33) should carry IGST']","Dear Volt Cables team, we are unable to process invoice VOL/26-849 dated 2026-11-23 because the GST type does not match the place of supply. Details: inter-state supply (vendor state 24, place of supply 33) should carry IGST. Please share a corrected invoice or credit note. Regards, Accounts Payable."
+FAS/26-195,Fastener House,13865.0,post,[],[],
+PAC/26-128,Pack Right Industries,18526.0,post,[],[],
+SEN/26-782,Sensa Automation,22951.0,hold,['INVALID_GSTIN'],['GSTIN 36ZSJCA3269U1ZA fails validation (checksum)'],"Dear Sensa Automation team, we are unable to process invoice SEN/26-782 dated 2026-09-20 because the GSTIN on the invoice does not match our records. Details: GSTIN 36ZSJCA3269U1ZA fails validation (checksum). Please share a corrected invoice or credit note. Regards, Accounts Payable."

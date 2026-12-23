@@ -1,0 +1,13 @@
+PACK RIGHT INDUSTRIES  |  GST No. 33JPACV1746R1ZU
+INVOICE
+Bill # PAC/26-682    Dated 07-Nov-2026
+Your Order Ref.: PO-4509
+Particulars:
+1) [CUT-OIL-5L] Cutting oil 5L - 10 x Rs.1180.00 @ GST 18%
+2) [STL-ROD-10] Steel rod 10mm - 20 x Rs.78.00 @ GST 18%
+Sub-total Rs. 13,360.00
+CGST Rs. 1,202.40
+SGST Rs. 1,202.40
+TOTAL PAYABLE Rs. 15,764.80
+Remit to account 145384019161
+POS: 33

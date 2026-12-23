@@ -1,0 +1,19 @@
+TAX INVOICE
+Sri Murugan Steels
+GSTIN: 33ORYCO7893F1Z9
+Invoice No: SRI/26-176
+Invoice Date: 20/09/2026
+Buyer PO: PO-4506
+Place of Supply: 33-Tamil Nadu
+
+Item Code | Description | Qty | Rate | GST% | Amount
+BRG-6204 | Ball bearing 6204 | 50 | 145.00 | 18% | 7,250.00
+PKG-BOX-L | Corrugated box large | 50 | 32.00 | 5% | 1,600.00
+CBL-2.5 | Copper cable 2.5 sqmm (90m) | 10 | 3890.00 | 18% | 38,900.00
+
+Taxable Value: 47,750.00
+CGST: 4,193.50
+SGST: 4,193.50
+IGST: 0.00
+Grand Total: 56,137.00
+Bank A/c: 904954902673

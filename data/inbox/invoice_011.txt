@@ -1,0 +1,7 @@
+From: Sensa Automation (GSTIN 36ZSJCA3269U1Z2)
+invoice_number=SEN/27-417; date=2026-10-10; po=PO-4510
+place_of_supply_state=33
+line: code=SNS-PRX; qty=2; price=2350.0; gst=18.0
+line: code=CBL-2.5; qty=4; price=3890.0; gst=18.0
+taxable=20260.0; cgst=0.0; sgst=0.0; igst=3646.8; total=23906.8
+pay_to=910237409546

@@ -1,0 +1,18 @@
+TAX INVOICE
+Deccan Bearings
+GSTIN: 33UXTCU2908C1ZI
+Invoice No: DEC/27-854
+Invoice Date: 17/10/2026
+Buyer PO: PO-4500
+Place of Supply: 33-Tamil Nadu
+
+Item Code | Description | Qty | Rate | GST% | Amount
+BRG-6204 | Ball bearing 6204 | 25 | 145.00 | 18% | 3,625.00
+SNS-PRX | Proximity sensor | 2 | 2350.00 | 18% | 4,700.00
+
+Taxable Value: 8,325.00
+CGST: 749.25
+SGST: 749.25
+IGST: 0.00
+Grand Total: 9,823.50
+Bank A/c: 003390757938

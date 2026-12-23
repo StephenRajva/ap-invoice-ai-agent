@@ -1,0 +1,591 @@
+po_id,item,desc,uom,qty,unit_price,gst_rate
+PO-4500,BRG-6204,Ball bearing 6204,nos,25,145.0,18.0
+PO-4500,SNS-PRX,Proximity sensor,nos,2,2350.0,18.0
+PO-4501,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4502,BRG-6204,Ball bearing 6204,nos,10,145.0,18.0
+PO-4503,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,2,3890.0,18.0
+PO-4503,CUT-OIL-5L,Cutting oil 5L,can,2,1180.0,18.0
+PO-4504,STL-ROD-10,Steel rod 10mm,kg,20,78.0,18.0
+PO-4504,PKG-BOX-L,Corrugated box large,nos,100,32.0,5.0
+PO-4505,BLT-M8,Hex bolt M8 (100),pkt,20,265.0,18.0
+PO-4506,BRG-6204,Ball bearing 6204,nos,50,145.0,18.0
+PO-4506,PKG-BOX-L,Corrugated box large,nos,50,32.0,5.0
+PO-4506,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4507,STL-ROD-10,Steel rod 10mm,kg,10,78.0,18.0
+PO-4508,GLV-NTR,Nitrile gloves (box),box,10,410.0,5.0
+PO-4508,BRG-6204,Ball bearing 6204,nos,200,145.0,18.0
+PO-4509,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4509,STL-ROD-10,Steel rod 10mm,kg,20,78.0,18.0
+PO-4510,SNS-PRX,Proximity sensor,nos,2,2350.0,18.0
+PO-4510,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4511,STL-ROD-10,Steel rod 10mm,kg,10,78.0,18.0
+PO-4511,PKG-BOX-L,Corrugated box large,nos,50,32.0,5.0
+PO-4511,GLV-NTR,Nitrile gloves (box),box,10,410.0,5.0
+PO-4512,PKG-BOX-L,Corrugated box large,nos,100,32.0,5.0
+PO-4512,GLV-NTR,Nitrile gloves (box),box,50,410.0,5.0
+PO-4513,PKG-BOX-L,Corrugated box large,nos,25,32.0,5.0
+PO-4513,GLV-NTR,Nitrile gloves (box),box,100,410.0,5.0
+PO-4513,BLT-M8,Hex bolt M8 (100),pkt,100,265.0,18.0
+PO-4514,BLT-M8,Hex bolt M8 (100),pkt,100,265.0,18.0
+PO-4515,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4515,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,5,3890.0,18.0
+PO-4516,PKG-BOX-L,Corrugated box large,nos,10,32.0,5.0
+PO-4517,GLV-NTR,Nitrile gloves (box),box,20,410.0,5.0
+PO-4518,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4519,SNS-PRX,Proximity sensor,nos,5,2350.0,18.0
+PO-4520,BRG-6204,Ball bearing 6204,nos,100,145.0,18.0
+PO-4520,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4521,SNS-PRX,Proximity sensor,nos,2,2350.0,18.0
+PO-4521,GLV-NTR,Nitrile gloves (box),box,10,410.0,5.0
+PO-4521,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4522,STL-ROD-10,Steel rod 10mm,kg,10,78.0,18.0
+PO-4522,BRG-6204,Ball bearing 6204,nos,50,145.0,18.0
+PO-4522,SNS-PRX,Proximity sensor,nos,5,2350.0,18.0
+PO-4523,SNS-PRX,Proximity sensor,nos,4,2350.0,18.0
+PO-4523,CUT-OIL-5L,Cutting oil 5L,can,2,1180.0,18.0
+PO-4524,BRG-6204,Ball bearing 6204,nos,20,145.0,18.0
+PO-4524,SNS-PRX,Proximity sensor,nos,4,2350.0,18.0
+PO-4525,SNS-PRX,Proximity sensor,nos,10,2350.0,18.0
+PO-4526,PKG-BOX-L,Corrugated box large,nos,100,32.0,5.0
+PO-4526,GLV-NTR,Nitrile gloves (box),box,200,410.0,5.0
+PO-4526,STL-ROD-10,Steel rod 10mm,kg,10,78.0,18.0
+PO-4527,BLT-M8,Hex bolt M8 (100),pkt,10,265.0,18.0
+PO-4527,GLV-NTR,Nitrile gloves (box),box,100,410.0,5.0
+PO-4528,STL-ROD-10,Steel rod 10mm,kg,25,78.0,18.0
+PO-4528,CUT-OIL-5L,Cutting oil 5L,can,5,1180.0,18.0
+PO-4528,BLT-M8,Hex bolt M8 (100),pkt,50,265.0,18.0
+PO-4529,BLT-M8,Hex bolt M8 (100),pkt,50,265.0,18.0
+PO-4529,STL-ROD-10,Steel rod 10mm,kg,20,78.0,18.0
+PO-4529,PKG-BOX-L,Corrugated box large,nos,25,32.0,5.0
+PO-4530,BLT-M8,Hex bolt M8 (100),pkt,10,265.0,18.0
+PO-4531,GLV-NTR,Nitrile gloves (box),box,50,410.0,5.0
+PO-4531,SNS-PRX,Proximity sensor,nos,4,2350.0,18.0
+PO-4531,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4532,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4532,SNS-PRX,Proximity sensor,nos,4,2350.0,18.0
+PO-4532,PKG-BOX-L,Corrugated box large,nos,200,32.0,5.0
+PO-4533,PKG-BOX-L,Corrugated box large,nos,25,32.0,5.0
+PO-4533,GLV-NTR,Nitrile gloves (box),box,20,410.0,5.0
+PO-4533,BRG-6204,Ball bearing 6204,nos,200,145.0,18.0
+PO-4534,GLV-NTR,Nitrile gloves (box),box,25,410.0,5.0
+PO-4534,CUT-OIL-5L,Cutting oil 5L,can,5,1180.0,18.0
+PO-4535,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,5,3890.0,18.0
+PO-4535,BLT-M8,Hex bolt M8 (100),pkt,10,265.0,18.0
+PO-4535,SNS-PRX,Proximity sensor,nos,2,2350.0,18.0
+PO-4536,SNS-PRX,Proximity sensor,nos,4,2350.0,18.0
+PO-4536,BRG-6204,Ball bearing 6204,nos,25,145.0,18.0
+PO-4537,PKG-BOX-L,Corrugated box large,nos,50,32.0,5.0
+PO-4537,BRG-6204,Ball bearing 6204,nos,10,145.0,18.0
+PO-4537,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4538,BRG-6204,Ball bearing 6204,nos,10,145.0,18.0
+PO-4538,PKG-BOX-L,Corrugated box large,nos,10,32.0,5.0
+PO-4539,SNS-PRX,Proximity sensor,nos,5,2350.0,18.0
+PO-4539,BLT-M8,Hex bolt M8 (100),pkt,200,265.0,18.0
+PO-4539,CUT-OIL-5L,Cutting oil 5L,can,2,1180.0,18.0
+PO-4540,STL-ROD-10,Steel rod 10mm,kg,200,78.0,18.0
+PO-4540,GLV-NTR,Nitrile gloves (box),box,50,410.0,5.0
+PO-4541,GLV-NTR,Nitrile gloves (box),box,50,410.0,5.0
+PO-4541,PKG-BOX-L,Corrugated box large,nos,25,32.0,5.0
+PO-4542,SNS-PRX,Proximity sensor,nos,4,2350.0,18.0
+PO-4543,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4543,BLT-M8,Hex bolt M8 (100),pkt,200,265.0,18.0
+PO-4544,STL-ROD-10,Steel rod 10mm,kg,10,78.0,18.0
+PO-4544,SNS-PRX,Proximity sensor,nos,10,2350.0,18.0
+PO-4545,PKG-BOX-L,Corrugated box large,nos,25,32.0,5.0
+PO-4545,SNS-PRX,Proximity sensor,nos,4,2350.0,18.0
+PO-4545,BLT-M8,Hex bolt M8 (100),pkt,10,265.0,18.0
+PO-4546,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4546,STL-ROD-10,Steel rod 10mm,kg,25,78.0,18.0
+PO-4547,PKG-BOX-L,Corrugated box large,nos,200,32.0,5.0
+PO-4547,STL-ROD-10,Steel rod 10mm,kg,200,78.0,18.0
+PO-4547,SNS-PRX,Proximity sensor,nos,10,2350.0,18.0
+PO-4548,PKG-BOX-L,Corrugated box large,nos,100,32.0,5.0
+PO-4548,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4548,SNS-PRX,Proximity sensor,nos,5,2350.0,18.0
+PO-4549,BLT-M8,Hex bolt M8 (100),pkt,20,265.0,18.0
+PO-4549,STL-ROD-10,Steel rod 10mm,kg,200,78.0,18.0
+PO-4550,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4551,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4552,STL-ROD-10,Steel rod 10mm,kg,25,78.0,18.0
+PO-4552,PKG-BOX-L,Corrugated box large,nos,10,32.0,5.0
+PO-4552,BLT-M8,Hex bolt M8 (100),pkt,100,265.0,18.0
+PO-4553,STL-ROD-10,Steel rod 10mm,kg,10,78.0,18.0
+PO-4553,SNS-PRX,Proximity sensor,nos,10,2350.0,18.0
+PO-4553,BLT-M8,Hex bolt M8 (100),pkt,10,265.0,18.0
+PO-4554,BRG-6204,Ball bearing 6204,nos,200,145.0,18.0
+PO-4554,GLV-NTR,Nitrile gloves (box),box,100,410.0,5.0
+PO-4554,PKG-BOX-L,Corrugated box large,nos,25,32.0,5.0
+PO-4555,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4556,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4557,STL-ROD-10,Steel rod 10mm,kg,10,78.0,18.0
+PO-4557,SNS-PRX,Proximity sensor,nos,10,2350.0,18.0
+PO-4558,GLV-NTR,Nitrile gloves (box),box,200,410.0,5.0
+PO-4558,CUT-OIL-5L,Cutting oil 5L,can,2,1180.0,18.0
+PO-4559,BLT-M8,Hex bolt M8 (100),pkt,25,265.0,18.0
+PO-4559,SNS-PRX,Proximity sensor,nos,2,2350.0,18.0
+PO-4559,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4560,BLT-M8,Hex bolt M8 (100),pkt,200,265.0,18.0
+PO-4560,BRG-6204,Ball bearing 6204,nos,50,145.0,18.0
+PO-4560,STL-ROD-10,Steel rod 10mm,kg,20,78.0,18.0
+PO-4561,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,5,3890.0,18.0
+PO-4561,STL-ROD-10,Steel rod 10mm,kg,50,78.0,18.0
+PO-4561,PKG-BOX-L,Corrugated box large,nos,50,32.0,5.0
+PO-4562,PKG-BOX-L,Corrugated box large,nos,50,32.0,5.0
+PO-4562,BLT-M8,Hex bolt M8 (100),pkt,25,265.0,18.0
+PO-4563,CUT-OIL-5L,Cutting oil 5L,can,2,1180.0,18.0
+PO-4564,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4564,CUT-OIL-5L,Cutting oil 5L,can,2,1180.0,18.0
+PO-4565,BRG-6204,Ball bearing 6204,nos,20,145.0,18.0
+PO-4565,GLV-NTR,Nitrile gloves (box),box,200,410.0,5.0
+PO-4566,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4567,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4567,BRG-6204,Ball bearing 6204,nos,50,145.0,18.0
+PO-4567,BLT-M8,Hex bolt M8 (100),pkt,20,265.0,18.0
+PO-4568,PKG-BOX-L,Corrugated box large,nos,100,32.0,5.0
+PO-4568,GLV-NTR,Nitrile gloves (box),box,100,410.0,5.0
+PO-4568,BRG-6204,Ball bearing 6204,nos,25,145.0,18.0
+PO-4569,GLV-NTR,Nitrile gloves (box),box,10,410.0,5.0
+PO-4569,BLT-M8,Hex bolt M8 (100),pkt,200,265.0,18.0
+PO-4570,GLV-NTR,Nitrile gloves (box),box,10,410.0,5.0
+PO-4570,BLT-M8,Hex bolt M8 (100),pkt,20,265.0,18.0
+PO-4570,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4571,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4571,BRG-6204,Ball bearing 6204,nos,200,145.0,18.0
+PO-4571,CUT-OIL-5L,Cutting oil 5L,can,2,1180.0,18.0
+PO-4572,CUT-OIL-5L,Cutting oil 5L,can,5,1180.0,18.0
+PO-4573,STL-ROD-10,Steel rod 10mm,kg,50,78.0,18.0
+PO-4574,BLT-M8,Hex bolt M8 (100),pkt,10,265.0,18.0
+PO-4575,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,5,3890.0,18.0
+PO-4576,BRG-6204,Ball bearing 6204,nos,25,145.0,18.0
+PO-4576,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4577,PKG-BOX-L,Corrugated box large,nos,25,32.0,5.0
+PO-4578,BLT-M8,Hex bolt M8 (100),pkt,25,265.0,18.0
+PO-4579,PKG-BOX-L,Corrugated box large,nos,20,32.0,5.0
+PO-4580,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4580,SNS-PRX,Proximity sensor,nos,10,2350.0,18.0
+PO-4580,CUT-OIL-5L,Cutting oil 5L,can,5,1180.0,18.0
+PO-4581,BRG-6204,Ball bearing 6204,nos,200,145.0,18.0
+PO-4581,BLT-M8,Hex bolt M8 (100),pkt,25,265.0,18.0
+PO-4581,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,2,3890.0,18.0
+PO-4582,GLV-NTR,Nitrile gloves (box),box,20,410.0,5.0
+PO-4582,BRG-6204,Ball bearing 6204,nos,25,145.0,18.0
+PO-4582,BLT-M8,Hex bolt M8 (100),pkt,100,265.0,18.0
+PO-4583,SNS-PRX,Proximity sensor,nos,2,2350.0,18.0
+PO-4583,PKG-BOX-L,Corrugated box large,nos,100,32.0,5.0
+PO-4584,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4585,PKG-BOX-L,Corrugated box large,nos,100,32.0,5.0
+PO-4586,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4586,BRG-6204,Ball bearing 6204,nos,10,145.0,18.0
+PO-4586,GLV-NTR,Nitrile gloves (box),box,200,410.0,5.0
+PO-4587,PKG-BOX-L,Corrugated box large,nos,25,32.0,5.0
+PO-4587,BRG-6204,Ball bearing 6204,nos,100,145.0,18.0
+PO-4587,BLT-M8,Hex bolt M8 (100),pkt,25,265.0,18.0
+PO-4588,PKG-BOX-L,Corrugated box large,nos,200,32.0,5.0
+PO-4588,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4588,BLT-M8,Hex bolt M8 (100),pkt,10,265.0,18.0
+PO-4589,GLV-NTR,Nitrile gloves (box),box,20,410.0,5.0
+PO-4589,BLT-M8,Hex bolt M8 (100),pkt,20,265.0,18.0
+PO-4589,BRG-6204,Ball bearing 6204,nos,50,145.0,18.0
+PO-4590,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,5,3890.0,18.0
+PO-4590,BRG-6204,Ball bearing 6204,nos,20,145.0,18.0
+PO-4590,PKG-BOX-L,Corrugated box large,nos,50,32.0,5.0
+PO-4591,PKG-BOX-L,Corrugated box large,nos,100,32.0,5.0
+PO-4591,BLT-M8,Hex bolt M8 (100),pkt,50,265.0,18.0
+PO-4592,SNS-PRX,Proximity sensor,nos,10,2350.0,18.0
+PO-4592,BRG-6204,Ball bearing 6204,nos,25,145.0,18.0
+PO-4593,BLT-M8,Hex bolt M8 (100),pkt,10,265.0,18.0
+PO-4594,GLV-NTR,Nitrile gloves (box),box,20,410.0,5.0
+PO-4594,BRG-6204,Ball bearing 6204,nos,100,145.0,18.0
+PO-4595,STL-ROD-10,Steel rod 10mm,kg,25,78.0,18.0
+PO-4595,BLT-M8,Hex bolt M8 (100),pkt,20,265.0,18.0
+PO-4596,BRG-6204,Ball bearing 6204,nos,200,145.0,18.0
+PO-4596,CUT-OIL-5L,Cutting oil 5L,can,2,1180.0,18.0
+PO-4597,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,2,3890.0,18.0
+PO-4597,PKG-BOX-L,Corrugated box large,nos,100,32.0,5.0
+PO-4597,BLT-M8,Hex bolt M8 (100),pkt,200,265.0,18.0
+PO-4598,PKG-BOX-L,Corrugated box large,nos,25,32.0,5.0
+PO-4599,STL-ROD-10,Steel rod 10mm,kg,25,78.0,18.0
+PO-4600,PKG-BOX-L,Corrugated box large,nos,200,32.0,5.0
+PO-4600,BLT-M8,Hex bolt M8 (100),pkt,20,265.0,18.0
+PO-4600,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,2,3890.0,18.0
+PO-4601,BLT-M8,Hex bolt M8 (100),pkt,10,265.0,18.0
+PO-4601,GLV-NTR,Nitrile gloves (box),box,50,410.0,5.0
+PO-4601,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4602,STL-ROD-10,Steel rod 10mm,kg,25,78.0,18.0
+PO-4602,GLV-NTR,Nitrile gloves (box),box,25,410.0,5.0
+PO-4603,BRG-6204,Ball bearing 6204,nos,200,145.0,18.0
+PO-4603,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,2,3890.0,18.0
+PO-4604,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,2,3890.0,18.0
+PO-4604,BRG-6204,Ball bearing 6204,nos,50,145.0,18.0
+PO-4605,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,2,3890.0,18.0
+PO-4606,BRG-6204,Ball bearing 6204,nos,100,145.0,18.0
+PO-4606,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4607,BLT-M8,Hex bolt M8 (100),pkt,200,265.0,18.0
+PO-4607,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4607,STL-ROD-10,Steel rod 10mm,kg,20,78.0,18.0
+PO-4608,STL-ROD-10,Steel rod 10mm,kg,200,78.0,18.0
+PO-4609,SNS-PRX,Proximity sensor,nos,10,2350.0,18.0
+PO-4609,BLT-M8,Hex bolt M8 (100),pkt,100,265.0,18.0
+PO-4610,GLV-NTR,Nitrile gloves (box),box,200,410.0,5.0
+PO-4611,BRG-6204,Ball bearing 6204,nos,25,145.0,18.0
+PO-4611,PKG-BOX-L,Corrugated box large,nos,25,32.0,5.0
+PO-4611,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4612,BRG-6204,Ball bearing 6204,nos,50,145.0,18.0
+PO-4612,GLV-NTR,Nitrile gloves (box),box,25,410.0,5.0
+PO-4612,SNS-PRX,Proximity sensor,nos,5,2350.0,18.0
+PO-4613,STL-ROD-10,Steel rod 10mm,kg,50,78.0,18.0
+PO-4613,BRG-6204,Ball bearing 6204,nos,200,145.0,18.0
+PO-4613,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4614,BRG-6204,Ball bearing 6204,nos,10,145.0,18.0
+PO-4614,SNS-PRX,Proximity sensor,nos,5,2350.0,18.0
+PO-4615,SNS-PRX,Proximity sensor,nos,2,2350.0,18.0
+PO-4616,GLV-NTR,Nitrile gloves (box),box,20,410.0,5.0
+PO-4616,PKG-BOX-L,Corrugated box large,nos,50,32.0,5.0
+PO-4616,BLT-M8,Hex bolt M8 (100),pkt,50,265.0,18.0
+PO-4617,PKG-BOX-L,Corrugated box large,nos,200,32.0,5.0
+PO-4617,CUT-OIL-5L,Cutting oil 5L,can,2,1180.0,18.0
+PO-4617,GLV-NTR,Nitrile gloves (box),box,200,410.0,5.0
+PO-4618,STL-ROD-10,Steel rod 10mm,kg,10,78.0,18.0
+PO-4618,CUT-OIL-5L,Cutting oil 5L,can,2,1180.0,18.0
+PO-4618,BLT-M8,Hex bolt M8 (100),pkt,25,265.0,18.0
+PO-4619,GLV-NTR,Nitrile gloves (box),box,100,410.0,5.0
+PO-4619,PKG-BOX-L,Corrugated box large,nos,10,32.0,5.0
+PO-4620,BLT-M8,Hex bolt M8 (100),pkt,25,265.0,18.0
+PO-4621,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4621,SNS-PRX,Proximity sensor,nos,2,2350.0,18.0
+PO-4621,STL-ROD-10,Steel rod 10mm,kg,20,78.0,18.0
+PO-4622,PKG-BOX-L,Corrugated box large,nos,100,32.0,5.0
+PO-4622,CUT-OIL-5L,Cutting oil 5L,can,2,1180.0,18.0
+PO-4623,BRG-6204,Ball bearing 6204,nos,20,145.0,18.0
+PO-4623,STL-ROD-10,Steel rod 10mm,kg,10,78.0,18.0
+PO-4624,PKG-BOX-L,Corrugated box large,nos,10,32.0,5.0
+PO-4624,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,2,3890.0,18.0
+PO-4624,SNS-PRX,Proximity sensor,nos,10,2350.0,18.0
+PO-4625,BLT-M8,Hex bolt M8 (100),pkt,25,265.0,18.0
+PO-4625,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,2,3890.0,18.0
+PO-4625,STL-ROD-10,Steel rod 10mm,kg,200,78.0,18.0
+PO-4626,BRG-6204,Ball bearing 6204,nos,25,145.0,18.0
+PO-4627,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4628,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4628,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4629,BRG-6204,Ball bearing 6204,nos,20,145.0,18.0
+PO-4629,SNS-PRX,Proximity sensor,nos,10,2350.0,18.0
+PO-4630,BRG-6204,Ball bearing 6204,nos,100,145.0,18.0
+PO-4630,GLV-NTR,Nitrile gloves (box),box,10,410.0,5.0
+PO-4630,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,2,3890.0,18.0
+PO-4631,PKG-BOX-L,Corrugated box large,nos,25,32.0,5.0
+PO-4631,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4632,PKG-BOX-L,Corrugated box large,nos,200,32.0,5.0
+PO-4633,CUT-OIL-5L,Cutting oil 5L,can,2,1180.0,18.0
+PO-4634,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4634,PKG-BOX-L,Corrugated box large,nos,20,32.0,5.0
+PO-4635,GLV-NTR,Nitrile gloves (box),box,25,410.0,5.0
+PO-4635,PKG-BOX-L,Corrugated box large,nos,20,32.0,5.0
+PO-4635,STL-ROD-10,Steel rod 10mm,kg,25,78.0,18.0
+PO-4636,BRG-6204,Ball bearing 6204,nos,10,145.0,18.0
+PO-4637,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4638,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4638,BRG-6204,Ball bearing 6204,nos,10,145.0,18.0
+PO-4638,SNS-PRX,Proximity sensor,nos,2,2350.0,18.0
+PO-4639,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4639,GLV-NTR,Nitrile gloves (box),box,100,410.0,5.0
+PO-4640,GLV-NTR,Nitrile gloves (box),box,10,410.0,5.0
+PO-4641,SNS-PRX,Proximity sensor,nos,4,2350.0,18.0
+PO-4642,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4642,GLV-NTR,Nitrile gloves (box),box,200,410.0,5.0
+PO-4643,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4643,BLT-M8,Hex bolt M8 (100),pkt,25,265.0,18.0
+PO-4644,SNS-PRX,Proximity sensor,nos,2,2350.0,18.0
+PO-4644,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,2,3890.0,18.0
+PO-4644,BLT-M8,Hex bolt M8 (100),pkt,20,265.0,18.0
+PO-4645,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4645,PKG-BOX-L,Corrugated box large,nos,100,32.0,5.0
+PO-4646,PKG-BOX-L,Corrugated box large,nos,20,32.0,5.0
+PO-4647,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4648,PKG-BOX-L,Corrugated box large,nos,20,32.0,5.0
+PO-4648,BLT-M8,Hex bolt M8 (100),pkt,10,265.0,18.0
+PO-4649,GLV-NTR,Nitrile gloves (box),box,20,410.0,5.0
+PO-4649,STL-ROD-10,Steel rod 10mm,kg,20,78.0,18.0
+PO-4649,BLT-M8,Hex bolt M8 (100),pkt,200,265.0,18.0
+PO-4650,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,2,3890.0,18.0
+PO-4651,STL-ROD-10,Steel rod 10mm,kg,50,78.0,18.0
+PO-4652,GLV-NTR,Nitrile gloves (box),box,100,410.0,5.0
+PO-4652,BLT-M8,Hex bolt M8 (100),pkt,25,265.0,18.0
+PO-4653,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4653,PKG-BOX-L,Corrugated box large,nos,200,32.0,5.0
+PO-4653,BLT-M8,Hex bolt M8 (100),pkt,100,265.0,18.0
+PO-4654,SNS-PRX,Proximity sensor,nos,2,2350.0,18.0
+PO-4654,PKG-BOX-L,Corrugated box large,nos,10,32.0,5.0
+PO-4654,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4655,SNS-PRX,Proximity sensor,nos,10,2350.0,18.0
+PO-4656,GLV-NTR,Nitrile gloves (box),box,200,410.0,5.0
+PO-4657,SNS-PRX,Proximity sensor,nos,4,2350.0,18.0
+PO-4657,BRG-6204,Ball bearing 6204,nos,25,145.0,18.0
+PO-4658,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4659,PKG-BOX-L,Corrugated box large,nos,50,32.0,5.0
+PO-4659,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4659,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4660,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4660,SNS-PRX,Proximity sensor,nos,2,2350.0,18.0
+PO-4661,BLT-M8,Hex bolt M8 (100),pkt,200,265.0,18.0
+PO-4661,PKG-BOX-L,Corrugated box large,nos,200,32.0,5.0
+PO-4661,CUT-OIL-5L,Cutting oil 5L,can,5,1180.0,18.0
+PO-4662,SNS-PRX,Proximity sensor,nos,5,2350.0,18.0
+PO-4663,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4663,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,5,3890.0,18.0
+PO-4664,BLT-M8,Hex bolt M8 (100),pkt,50,265.0,18.0
+PO-4665,BRG-6204,Ball bearing 6204,nos,10,145.0,18.0
+PO-4665,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,5,3890.0,18.0
+PO-4665,BLT-M8,Hex bolt M8 (100),pkt,200,265.0,18.0
+PO-4666,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,5,3890.0,18.0
+PO-4667,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4667,GLV-NTR,Nitrile gloves (box),box,200,410.0,5.0
+PO-4668,BRG-6204,Ball bearing 6204,nos,200,145.0,18.0
+PO-4668,SNS-PRX,Proximity sensor,nos,4,2350.0,18.0
+PO-4669,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4669,BRG-6204,Ball bearing 6204,nos,20,145.0,18.0
+PO-4670,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4670,GLV-NTR,Nitrile gloves (box),box,10,410.0,5.0
+PO-4671,BRG-6204,Ball bearing 6204,nos,25,145.0,18.0
+PO-4671,SNS-PRX,Proximity sensor,nos,10,2350.0,18.0
+PO-4672,BLT-M8,Hex bolt M8 (100),pkt,50,265.0,18.0
+PO-4672,STL-ROD-10,Steel rod 10mm,kg,50,78.0,18.0
+PO-4672,CUT-OIL-5L,Cutting oil 5L,can,5,1180.0,18.0
+PO-4673,SNS-PRX,Proximity sensor,nos,5,2350.0,18.0
+PO-4674,SNS-PRX,Proximity sensor,nos,2,2350.0,18.0
+PO-4675,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4675,PKG-BOX-L,Corrugated box large,nos,50,32.0,5.0
+PO-4675,CUT-OIL-5L,Cutting oil 5L,can,2,1180.0,18.0
+PO-4676,GLV-NTR,Nitrile gloves (box),box,100,410.0,5.0
+PO-4676,BRG-6204,Ball bearing 6204,nos,100,145.0,18.0
+PO-4677,PKG-BOX-L,Corrugated box large,nos,10,32.0,5.0
+PO-4678,GLV-NTR,Nitrile gloves (box),box,100,410.0,5.0
+PO-4678,BLT-M8,Hex bolt M8 (100),pkt,25,265.0,18.0
+PO-4678,PKG-BOX-L,Corrugated box large,nos,50,32.0,5.0
+PO-4679,PKG-BOX-L,Corrugated box large,nos,200,32.0,5.0
+PO-4679,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4679,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4680,BRG-6204,Ball bearing 6204,nos,10,145.0,18.0
+PO-4681,GLV-NTR,Nitrile gloves (box),box,200,410.0,5.0
+PO-4681,STL-ROD-10,Steel rod 10mm,kg,50,78.0,18.0
+PO-4681,SNS-PRX,Proximity sensor,nos,2,2350.0,18.0
+PO-4682,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4682,SNS-PRX,Proximity sensor,nos,5,2350.0,18.0
+PO-4683,STL-ROD-10,Steel rod 10mm,kg,50,78.0,18.0
+PO-4683,PKG-BOX-L,Corrugated box large,nos,50,32.0,5.0
+PO-4684,BLT-M8,Hex bolt M8 (100),pkt,100,265.0,18.0
+PO-4685,GLV-NTR,Nitrile gloves (box),box,25,410.0,5.0
+PO-4685,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4685,PKG-BOX-L,Corrugated box large,nos,20,32.0,5.0
+PO-4686,PKG-BOX-L,Corrugated box large,nos,20,32.0,5.0
+PO-4686,STL-ROD-10,Steel rod 10mm,kg,50,78.0,18.0
+PO-4686,CUT-OIL-5L,Cutting oil 5L,can,2,1180.0,18.0
+PO-4687,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4687,BLT-M8,Hex bolt M8 (100),pkt,25,265.0,18.0
+PO-4688,PKG-BOX-L,Corrugated box large,nos,10,32.0,5.0
+PO-4688,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,5,3890.0,18.0
+PO-4689,GLV-NTR,Nitrile gloves (box),box,20,410.0,5.0
+PO-4690,BLT-M8,Hex bolt M8 (100),pkt,10,265.0,18.0
+PO-4690,SNS-PRX,Proximity sensor,nos,10,2350.0,18.0
+PO-4690,PKG-BOX-L,Corrugated box large,nos,10,32.0,5.0
+PO-4691,CUT-OIL-5L,Cutting oil 5L,can,2,1180.0,18.0
+PO-4692,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4693,BRG-6204,Ball bearing 6204,nos,20,145.0,18.0
+PO-4693,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4694,BRG-6204,Ball bearing 6204,nos,20,145.0,18.0
+PO-4694,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4694,PKG-BOX-L,Corrugated box large,nos,20,32.0,5.0
+PO-4695,GLV-NTR,Nitrile gloves (box),box,10,410.0,5.0
+PO-4695,STL-ROD-10,Steel rod 10mm,kg,10,78.0,18.0
+PO-4696,BLT-M8,Hex bolt M8 (100),pkt,25,265.0,18.0
+PO-4696,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,5,3890.0,18.0
+PO-4696,PKG-BOX-L,Corrugated box large,nos,100,32.0,5.0
+PO-4697,BLT-M8,Hex bolt M8 (100),pkt,10,265.0,18.0
+PO-4697,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4698,PKG-BOX-L,Corrugated box large,nos,200,32.0,5.0
+PO-4698,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,5,3890.0,18.0
+PO-4699,STL-ROD-10,Steel rod 10mm,kg,20,78.0,18.0
+PO-4699,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4699,CUT-OIL-5L,Cutting oil 5L,can,5,1180.0,18.0
+PO-4700,PKG-BOX-L,Corrugated box large,nos,10,32.0,5.0
+PO-4701,BRG-6204,Ball bearing 6204,nos,50,145.0,18.0
+PO-4701,STL-ROD-10,Steel rod 10mm,kg,200,78.0,18.0
+PO-4702,PKG-BOX-L,Corrugated box large,nos,100,32.0,5.0
+PO-4702,BLT-M8,Hex bolt M8 (100),pkt,100,265.0,18.0
+PO-4702,STL-ROD-10,Steel rod 10mm,kg,10,78.0,18.0
+PO-4703,GLV-NTR,Nitrile gloves (box),box,25,410.0,5.0
+PO-4703,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4704,BRG-6204,Ball bearing 6204,nos,25,145.0,18.0
+PO-4704,BLT-M8,Hex bolt M8 (100),pkt,50,265.0,18.0
+PO-4705,BLT-M8,Hex bolt M8 (100),pkt,10,265.0,18.0
+PO-4706,SNS-PRX,Proximity sensor,nos,2,2350.0,18.0
+PO-4706,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4707,PKG-BOX-L,Corrugated box large,nos,25,32.0,5.0
+PO-4707,GLV-NTR,Nitrile gloves (box),box,200,410.0,5.0
+PO-4708,PKG-BOX-L,Corrugated box large,nos,50,32.0,5.0
+PO-4709,PKG-BOX-L,Corrugated box large,nos,50,32.0,5.0
+PO-4709,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4709,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4710,SNS-PRX,Proximity sensor,nos,10,2350.0,18.0
+PO-4711,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,2,3890.0,18.0
+PO-4711,PKG-BOX-L,Corrugated box large,nos,100,32.0,5.0
+PO-4711,BRG-6204,Ball bearing 6204,nos,200,145.0,18.0
+PO-4712,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4712,SNS-PRX,Proximity sensor,nos,5,2350.0,18.0
+PO-4713,BLT-M8,Hex bolt M8 (100),pkt,10,265.0,18.0
+PO-4713,PKG-BOX-L,Corrugated box large,nos,25,32.0,5.0
+PO-4714,CUT-OIL-5L,Cutting oil 5L,can,5,1180.0,18.0
+PO-4714,STL-ROD-10,Steel rod 10mm,kg,25,78.0,18.0
+PO-4715,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4715,STL-ROD-10,Steel rod 10mm,kg,50,78.0,18.0
+PO-4716,BRG-6204,Ball bearing 6204,nos,200,145.0,18.0
+PO-4716,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,2,3890.0,18.0
+PO-4717,STL-ROD-10,Steel rod 10mm,kg,25,78.0,18.0
+PO-4717,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4718,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4719,BLT-M8,Hex bolt M8 (100),pkt,10,265.0,18.0
+PO-4719,STL-ROD-10,Steel rod 10mm,kg,200,78.0,18.0
+PO-4720,PKG-BOX-L,Corrugated box large,nos,20,32.0,5.0
+PO-4721,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4721,BRG-6204,Ball bearing 6204,nos,200,145.0,18.0
+PO-4722,CUT-OIL-5L,Cutting oil 5L,can,5,1180.0,18.0
+PO-4723,PKG-BOX-L,Corrugated box large,nos,50,32.0,5.0
+PO-4723,BRG-6204,Ball bearing 6204,nos,100,145.0,18.0
+PO-4723,STL-ROD-10,Steel rod 10mm,kg,25,78.0,18.0
+PO-4724,SNS-PRX,Proximity sensor,nos,10,2350.0,18.0
+PO-4725,GLV-NTR,Nitrile gloves (box),box,50,410.0,5.0
+PO-4726,SNS-PRX,Proximity sensor,nos,5,2350.0,18.0
+PO-4726,GLV-NTR,Nitrile gloves (box),box,10,410.0,5.0
+PO-4726,STL-ROD-10,Steel rod 10mm,kg,10,78.0,18.0
+PO-4727,BRG-6204,Ball bearing 6204,nos,10,145.0,18.0
+PO-4727,GLV-NTR,Nitrile gloves (box),box,200,410.0,5.0
+PO-4728,GLV-NTR,Nitrile gloves (box),box,50,410.0,5.0
+PO-4728,PKG-BOX-L,Corrugated box large,nos,100,32.0,5.0
+PO-4729,STL-ROD-10,Steel rod 10mm,kg,25,78.0,18.0
+PO-4729,SNS-PRX,Proximity sensor,nos,10,2350.0,18.0
+PO-4730,GLV-NTR,Nitrile gloves (box),box,100,410.0,5.0
+PO-4730,CUT-OIL-5L,Cutting oil 5L,can,2,1180.0,18.0
+PO-4730,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4731,SNS-PRX,Proximity sensor,nos,10,2350.0,18.0
+PO-4732,STL-ROD-10,Steel rod 10mm,kg,50,78.0,18.0
+PO-4733,PKG-BOX-L,Corrugated box large,nos,50,32.0,5.0
+PO-4734,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4735,BRG-6204,Ball bearing 6204,nos,200,145.0,18.0
+PO-4736,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,5,3890.0,18.0
+PO-4736,BRG-6204,Ball bearing 6204,nos,25,145.0,18.0
+PO-4737,BLT-M8,Hex bolt M8 (100),pkt,25,265.0,18.0
+PO-4738,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4738,SNS-PRX,Proximity sensor,nos,10,2350.0,18.0
+PO-4738,PKG-BOX-L,Corrugated box large,nos,50,32.0,5.0
+PO-4739,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4740,GLV-NTR,Nitrile gloves (box),box,10,410.0,5.0
+PO-4740,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,5,3890.0,18.0
+PO-4740,BRG-6204,Ball bearing 6204,nos,200,145.0,18.0
+PO-4741,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4741,GLV-NTR,Nitrile gloves (box),box,25,410.0,5.0
+PO-4742,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4743,BRG-6204,Ball bearing 6204,nos,25,145.0,18.0
+PO-4744,GLV-NTR,Nitrile gloves (box),box,100,410.0,5.0
+PO-4744,BRG-6204,Ball bearing 6204,nos,25,145.0,18.0
+PO-4744,PKG-BOX-L,Corrugated box large,nos,100,32.0,5.0
+PO-4745,GLV-NTR,Nitrile gloves (box),box,50,410.0,5.0
+PO-4746,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4747,STL-ROD-10,Steel rod 10mm,kg,20,78.0,18.0
+PO-4747,PKG-BOX-L,Corrugated box large,nos,50,32.0,5.0
+PO-4747,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4748,PKG-BOX-L,Corrugated box large,nos,200,32.0,5.0
+PO-4749,GLV-NTR,Nitrile gloves (box),box,10,410.0,5.0
+PO-4749,STL-ROD-10,Steel rod 10mm,kg,25,78.0,18.0
+PO-4749,SNS-PRX,Proximity sensor,nos,5,2350.0,18.0
+PO-4750,BRG-6204,Ball bearing 6204,nos,25,145.0,18.0
+PO-4750,BLT-M8,Hex bolt M8 (100),pkt,10,265.0,18.0
+PO-4751,BLT-M8,Hex bolt M8 (100),pkt,10,265.0,18.0
+PO-4751,PKG-BOX-L,Corrugated box large,nos,10,32.0,5.0
+PO-4751,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4752,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4752,PKG-BOX-L,Corrugated box large,nos,20,32.0,5.0
+PO-4753,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4754,BLT-M8,Hex bolt M8 (100),pkt,100,265.0,18.0
+PO-4755,BRG-6204,Ball bearing 6204,nos,50,145.0,18.0
+PO-4755,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,2,3890.0,18.0
+PO-4756,BRG-6204,Ball bearing 6204,nos,25,145.0,18.0
+PO-4757,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4757,SNS-PRX,Proximity sensor,nos,4,2350.0,18.0
+PO-4757,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4758,GLV-NTR,Nitrile gloves (box),box,10,410.0,5.0
+PO-4759,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4760,BLT-M8,Hex bolt M8 (100),pkt,20,265.0,18.0
+PO-4760,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,5,3890.0,18.0
+PO-4761,SNS-PRX,Proximity sensor,nos,2,2350.0,18.0
+PO-4762,BRG-6204,Ball bearing 6204,nos,100,145.0,18.0
+PO-4763,BRG-6204,Ball bearing 6204,nos,100,145.0,18.0
+PO-4764,STL-ROD-10,Steel rod 10mm,kg,25,78.0,18.0
+PO-4765,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4766,CUT-OIL-5L,Cutting oil 5L,can,5,1180.0,18.0
+PO-4767,BRG-6204,Ball bearing 6204,nos,20,145.0,18.0
+PO-4768,PKG-BOX-L,Corrugated box large,nos,100,32.0,5.0
+PO-4768,GLV-NTR,Nitrile gloves (box),box,25,410.0,5.0
+PO-4768,BLT-M8,Hex bolt M8 (100),pkt,200,265.0,18.0
+PO-4769,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4769,SNS-PRX,Proximity sensor,nos,4,2350.0,18.0
+PO-4770,CUT-OIL-5L,Cutting oil 5L,can,5,1180.0,18.0
+PO-4771,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,5,3890.0,18.0
+PO-4771,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4771,GLV-NTR,Nitrile gloves (box),box,100,410.0,5.0
+PO-4772,BRG-6204,Ball bearing 6204,nos,25,145.0,18.0
+PO-4773,GLV-NTR,Nitrile gloves (box),box,100,410.0,5.0
+PO-4773,STL-ROD-10,Steel rod 10mm,kg,50,78.0,18.0
+PO-4774,PKG-BOX-L,Corrugated box large,nos,20,32.0,5.0
+PO-4775,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4776,BLT-M8,Hex bolt M8 (100),pkt,20,265.0,18.0
+PO-4777,SNS-PRX,Proximity sensor,nos,4,2350.0,18.0
+PO-4777,PKG-BOX-L,Corrugated box large,nos,50,32.0,5.0
+PO-4778,SNS-PRX,Proximity sensor,nos,5,2350.0,18.0
+PO-4779,BLT-M8,Hex bolt M8 (100),pkt,20,265.0,18.0
+PO-4779,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4780,PKG-BOX-L,Corrugated box large,nos,10,32.0,5.0
+PO-4781,CUT-OIL-5L,Cutting oil 5L,can,2,1180.0,18.0
+PO-4781,GLV-NTR,Nitrile gloves (box),box,50,410.0,5.0
+PO-4782,GLV-NTR,Nitrile gloves (box),box,10,410.0,5.0
+PO-4782,BRG-6204,Ball bearing 6204,nos,20,145.0,18.0
+PO-4783,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4783,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,5,3890.0,18.0
+PO-4784,CUT-OIL-5L,Cutting oil 5L,can,4,1180.0,18.0
+PO-4784,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,4,3890.0,18.0
+PO-4784,SNS-PRX,Proximity sensor,nos,2,2350.0,18.0
+PO-4785,STL-ROD-10,Steel rod 10mm,kg,25,78.0,18.0
+PO-4785,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4786,PKG-BOX-L,Corrugated box large,nos,100,32.0,5.0
+PO-4786,CUT-OIL-5L,Cutting oil 5L,can,2,1180.0,18.0
+PO-4787,BRG-6204,Ball bearing 6204,nos,25,145.0,18.0
+PO-4787,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4787,BLT-M8,Hex bolt M8 (100),pkt,100,265.0,18.0
+PO-4788,SNS-PRX,Proximity sensor,nos,10,2350.0,18.0
+PO-4788,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0
+PO-4789,PKG-BOX-L,Corrugated box large,nos,20,32.0,5.0
+PO-4789,BRG-6204,Ball bearing 6204,nos,50,145.0,18.0
+PO-4789,STL-ROD-10,Steel rod 10mm,kg,100,78.0,18.0
+PO-4790,CUT-OIL-5L,Cutting oil 5L,can,5,1180.0,18.0
+PO-4790,GLV-NTR,Nitrile gloves (box),box,20,410.0,5.0
+PO-4790,STL-ROD-10,Steel rod 10mm,kg,25,78.0,18.0
+PO-4791,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,2,3890.0,18.0
+PO-4791,STL-ROD-10,Steel rod 10mm,kg,50,78.0,18.0
+PO-4791,CUT-OIL-5L,Cutting oil 5L,can,5,1180.0,18.0
+PO-4792,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,2,3890.0,18.0
+PO-4792,GLV-NTR,Nitrile gloves (box),box,10,410.0,5.0
+PO-4792,BRG-6204,Ball bearing 6204,nos,10,145.0,18.0
+PO-4793,BRG-6204,Ball bearing 6204,nos,50,145.0,18.0
+PO-4793,BLT-M8,Hex bolt M8 (100),pkt,200,265.0,18.0
+PO-4793,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4794,BRG-6204,Ball bearing 6204,nos,20,145.0,18.0
+PO-4794,GLV-NTR,Nitrile gloves (box),box,10,410.0,5.0
+PO-4795,PKG-BOX-L,Corrugated box large,nos,25,32.0,5.0
+PO-4795,BLT-M8,Hex bolt M8 (100),pkt,20,265.0,18.0
+PO-4795,GLV-NTR,Nitrile gloves (box),box,100,410.0,5.0
+PO-4796,BLT-M8,Hex bolt M8 (100),pkt,25,265.0,18.0
+PO-4796,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,5,3890.0,18.0
+PO-4796,BRG-6204,Ball bearing 6204,nos,20,145.0,18.0
+PO-4797,SNS-PRX,Proximity sensor,nos,5,2350.0,18.0
+PO-4798,CUT-OIL-5L,Cutting oil 5L,can,10,1180.0,18.0
+PO-4798,STL-ROD-10,Steel rod 10mm,kg,50,78.0,18.0
+PO-4799,CBL-2.5,Copper cable 2.5 sqmm (90m),coil,10,3890.0,18.0

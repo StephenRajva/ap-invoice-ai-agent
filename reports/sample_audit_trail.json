@@ -1,0 +1,43 @@
+[
+  {
+    "ts": "2026-12-23T10:00:00",
+    "step": "extract",
+    "detail": {
+      "source": "rules",
+      "invoice_no": "DEC/27-854",
+      "grounding_problems": []
+    }
+  },
+  {
+    "ts": "2026-12-23T10:00:00",
+    "step": "vendor_checks",
+    "detail": "ok"
+  },
+  {
+    "ts": "2026-12-23T10:00:00",
+    "step": "three_way_match",
+    "detail": "ok"
+  },
+  {
+    "ts": "2026-12-23T10:00:00",
+    "step": "gst_checks",
+    "detail": "ok"
+  },
+  {
+    "ts": "2026-12-23T10:00:00",
+    "step": "arithmetic",
+    "detail": "ok"
+  },
+  {
+    "ts": "2026-12-23T10:00:00",
+    "step": "duplicate_check",
+    "detail": "ok"
+  },
+  {
+    "ts": "2026-12-23T10:00:00",
+    "step": "post",
+    "detail": {
+      "journal_entry": 1
+    }
+  }
+]

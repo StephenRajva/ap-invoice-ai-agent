@@ -1,0 +1,18 @@
+TAX INVOICE
+Konkan Tools
+GSTIN: 07FJLCQ9215E1ZM
+Invoice No: KON/26-335
+Invoice Date: 15/11/2026
+Buyer PO: PO-4503
+Place of Supply: 33-Tamil Nadu
+
+Item Code | Description | Qty | Rate | GST% | Amount
+CBL-2.5 | Copper cable 2.5 sqmm (90m) | 2 | 3890.00 | 18% | 7,780.00
+CUT-OIL-5L | Cutting oil 5L | 2 | 1180.00 | 18% | 2,360.00
+
+Taxable Value: 10,140.00
+CGST: 0.00
+SGST: 0.00
+IGST: 1,825.20
+Grand Total: 11,965.20
+Bank A/c: 758929007540

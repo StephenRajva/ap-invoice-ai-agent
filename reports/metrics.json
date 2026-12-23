@@ -1,0 +1,19 @@
+{
+  "invoices": 320,
+  "decision_accuracy": 0.9969,
+  "straight_through_rate": 0.578,
+  "false_holds": 1,
+  "missed_exceptions": 0,
+  "payment_blocked_inr": 1129795.42,
+  "journal_debits_equal_credits": true,
+  "exceptions_by_code": {
+    "PRICE_VARIANCE": 32,
+    "QTY_EXCEEDS_GRN": 26,
+    "DUPLICATE": 21,
+    "ARITHMETIC_ERROR": 19,
+    "TAX_TYPE_MISMATCH": 19,
+    "BANK_CHANGED": 14,
+    "NO_PO": 9,
+    "INVALID_GSTIN": 5
+  }
+}

@@ -1,0 +1,18 @@
+TAX INVOICE
+Lubetech Oils
+GSTIN: 29CAVCA3307M1Z2
+Invoice No: LUB/27-652
+Invoice Date: 14/12/2026
+Buyer PO: PO-4508
+Place of Supply: 33-Tamil Nadu
+
+Item Code | Description | Qty | Rate | GST% | Amount
+GLV-NTR | Nitrile gloves (box) | 10 | 410.00 | 5% | 4,100.00
+BRG-6204 | Ball bearing 6204 | 100 | 145.00 | 18% | 14,500.00
+
+Taxable Value: 18,600.00
+CGST: 0.00
+SGST: 0.00
+IGST: 2,815.00
+Grand Total: 21,415.00
+Bank A/c: 661934514506
